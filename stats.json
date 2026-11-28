@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T08:27:10+00:00",
+ "updated": "2026-11-28T20:35:02+00:00",
  "errors": [
   "Threads insights: 403: Application does not have permission for this action"
  ],
@@ -253,8 +253,8 @@
    "link": "https://www.instagram.com/p/DgP89mSFemk/",
    "likes": 1,
    "replies": 0,
-   "views": 9,
-   "reach": 4,
+   "views": 13,
+   "reach": 6,
    "saved": 0,
    "shares": 0
   },
@@ -265,7 +265,7 @@
    "link": "https://www.instagram.com/p/DgKzYMIoJZR/",
    "likes": 4,
    "replies": 0,
-   "views": 57,
+   "views": 58,
    "reach": 27,
    "saved": 0,
    "shares": 1
