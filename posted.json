@@ -1962,5 +1962,23 @@
     "posted_at": "2026-11-28T07:30:31.482417+00:00",
     "mood": "late",
     "text": "The last slide of most decks says 'Thank you' and an email address. The recency effect says the last thing they see is what they'll remember. End on the decision you want them to make."
+  },
+  {
+    "ids": [
+      "17966286996257090"
+    ],
+    "posted_at": "2026-11-29T15:00:50.401039+00:00",
+    "mood": "studio",
+    "kicker": "Studio Life",
+    "color": "stock",
+    "slides": [
+      {
+        "art": "invoice",
+        "title": "The bigger the invoice,\nthe longer the wait.",
+        "source": "Bonsai"
+      }
+    ],
+    "text": "Small invoices get paid between meetings. Big ones need a signature, a budget line and someone back from holiday. Bonsai found invoices over $20,000 were three times more likely to be paid late than invoices under $100. On a big project, split the money: a deposit, then milestones.",
+    "ig_id": "18085460453708933"
   }
 ]

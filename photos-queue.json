@@ -1,18 +1,5 @@
 [
   {
-    "mood": "studio",
-    "kicker": "Studio Life",
-    "color": "stock",
-    "slides": [
-      {
-        "art": "invoice",
-        "title": "The bigger the invoice,\nthe longer the wait.",
-        "source": "Bonsai"
-      }
-    ],
-    "text": "Small invoices get paid between meetings. Big ones need a signature, a budget line and someone back from holiday. Bonsai found invoices over $20,000 were three times more likely to be paid late than invoices under $100. On a big project, split the money: a deposit, then milestones."
-  },
-  {
     "mood": "page",
     "kicker": "The Page",
     "color": "stock",
