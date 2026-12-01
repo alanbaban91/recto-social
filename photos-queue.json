@@ -1,20 +1,5 @@
 [
   {
-    "mood": "page",
-    "kicker": "The Page",
-    "color": "stock",
-    "slides": [
-      {
-        "art": "quote",
-        "title": "",
-        "source": "Errol Morris, 2012",
-        "quote": "This sentence is set\nin Baskerville.\nDid you believe it\na little more?",
-        "sub": "In a 2012 test of about 45,000 New York Times readers,\nErrol Morris found Baskerville drew the most agreement\nof six typefaces. Not a lab study, and he said so."
-      }
-    ],
-    "text": "In 2012 Errol Morris showed the same passage to about 45,000 New York Times readers in six typefaces. Baskerville drew the most agreement and the least disagreement. The effect was small and the test wasn't a lab study. But type speaks before the words do. Choose it like you mean it."
-  },
-  {
     "mood": "studio",
     "kicker": "Studio Life",
     "color": "ink",

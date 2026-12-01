@@ -1980,5 +1980,25 @@
     ],
     "text": "Small invoices get paid between meetings. Big ones need a signature, a budget line and someone back from holiday. Bonsai found invoices over $20,000 were three times more likely to be paid late than invoices under $100. On a big project, split the money: a deposit, then milestones.",
     "ig_id": "18085460453708933"
+  },
+  {
+    "ids": [
+      "18116941367613312"
+    ],
+    "posted_at": "2026-12-01T15:01:04.726744+00:00",
+    "mood": "page",
+    "kicker": "The Page",
+    "color": "stock",
+    "slides": [
+      {
+        "art": "quote",
+        "title": "",
+        "source": "Errol Morris, 2012",
+        "quote": "This sentence is set\nin Baskerville.\nDid you believe it\na little more?",
+        "sub": "In a 2012 test of about 45,000 New York Times readers,\nErrol Morris found Baskerville drew the most agreement\nof six typefaces. Not a lab study, and he said so."
+      }
+    ],
+    "text": "In 2012 Errol Morris showed the same passage to about 45,000 New York Times readers in six typefaces. Baskerville drew the most agreement and the least disagreement. The effect was small and the test wasn't a lab study. But type speaks before the words do. Choose it like you mean it.",
+    "ig_id": "18118525043147167"
   }
 ]
