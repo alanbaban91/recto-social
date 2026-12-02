@@ -1,9 +1,15 @@
 {
- "updated": "2026-12-01T03:11:42+00:00",
+ "updated": "2026-12-02T03:35:41+00:00",
  "errors": [
   "Threads insights: 403: Application does not have permission for this action"
  ],
  "threads": [
+  {
+   "id": "18116941367613312",
+   "at": "2026-12-01T15:01:02+0000",
+   "text": "In 2012 Errol Morris showed the same passage to about 45,000 New York Times readers in six typefaces. Baskerville drew the most agreement and the least disagreement. The effect was small and the test wasn't a lab study. But type speaks before the words do. Choose it like you mean it.",
+   "link": "https://www.threads.com/@just.recto/post/DgaQLGoETKm"
+  },
   {
    "id": "17966286996257090",
    "at": "2026-11-29T15:00:48+0000",
@@ -237,15 +243,21 @@
    "at": "2026-11-22T12:30:30+0000",
    "text": "In Iyengar and Lepper's jam study (2000), a table of 24 jams drew more shoppers, but only 3% bought. With 6 jams, 30% did. Choice attracts. Too much choice stalls. Three packages in a proposal, not seven.",
    "link": "https://www.threads.com/@just.recto/post/DgCzyvaFs-h"
-  },
-  {
-   "id": "18153324256477664",
-   "at": "2026-11-22T10:00:32+0000",
-   "text": "Typographers recommend 45 to 75 characters per line for body text. Robert Bringhurst calls 66 the ideal. Longer, and the eye gets lost on the way back to the next line. A4 set edge to edge at 10pt can run past 100. Widen the margins, not the text.",
-   "link": "https://www.threads.com/@just.recto/post/DgCioZfoGgx"
   }
  ],
  "instagram": [
+  {
+   "id": "18118525043147167",
+   "at": "2026-12-01T15:00:50+0000",
+   "text": "In 2012 Errol Morris showed the same passage to about 45,000 New York Times readers in six typefaces. Baskerville drew the most agreement and the least disagreement. The effect was small and the test wasn't a lab study. But type speaks before the words do. Choose it like you mean it.",
+   "link": "https://www.instagram.com/p/DgaQKKqkckA/",
+   "likes": 0,
+   "replies": 0,
+   "views": 14,
+   "reach": 8,
+   "saved": 0,
+   "shares": 0
+  },
   {
    "id": "18085460453708933",
    "at": "2026-11-29T15:00:41+0000",
@@ -277,8 +289,8 @@
    "link": "https://www.instagram.com/p/DgKzYMIoJZR/",
    "likes": 6,
    "replies": 0,
-   "views": 66,
-   "reach": 27,
+   "views": 67,
+   "reach": 28,
    "saved": 0,
    "shares": 1
   },
@@ -613,7 +625,7 @@
    "link": "https://www.instagram.com/reel/De6_hhVM6l_/",
    "likes": 3,
    "replies": 0,
-   "views": 229,
+   "views": 230,
    "reach": 198,
    "saved": 1,
    "shares": 1
@@ -625,7 +637,7 @@
    "link": "https://www.instagram.com/reel/DejVGHlxmVl/",
    "likes": 6,
    "replies": 0,
-   "views": 660,
+   "views": 661,
    "reach": 543,
    "saved": 0,
    "shares": 2
@@ -637,7 +649,7 @@
    "link": "https://www.instagram.com/reel/DeJv2SUt274/",
    "likes": 7,
    "replies": 0,
-   "views": 254,
+   "views": 255,
    "reach": 169,
    "saved": 0,
    "shares": 1
@@ -713,18 +725,6 @@
    "reach": 53,
    "saved": 0,
    "shares": 1
-  },
-  {
-   "id": "18130299139702493",
-   "at": "2026-10-01T13:02:19+0000",
-   "text": "Moodboards, pitch decks, proposals. One editor, made for how creatives work. #moodboard #pitchdeck #designagency #commercialdesign #13am",
-   "link": "https://www.instagram.com/p/Dd8-HU2CAiz/",
-   "likes": 3,
-   "replies": 0,
-   "views": 38,
-   "reach": 17,
-   "saved": 0,
-   "shares": 0
   }
  ]
 }
