@@ -1,9 +1,15 @@
 {
- "updated": "2026-12-03T08:16:36+00:00",
+ "updated": "2026-12-04T08:09:24+00:00",
  "errors": [
   "Threads insights: 403: Application does not have permission for this action"
  ],
  "threads": [
+  {
+   "id": "18104504870434711",
+   "at": "2026-12-03T15:01:13+0000",
+   "text": "Agencies in the ANA and 4A's study put an average of 11 people on a new-business pitch, and 18 when they were defending an existing account. Seven extra people, all of them not working on anything else. Before the next yes, count the chairs, not just the hours.",
+   "link": "https://www.threads.com/@just.recto/post/DgfZyOjm5LO"
+  },
   {
    "id": "18116941367613312",
    "at": "2026-12-01T15:01:02+0000",
@@ -237,15 +243,21 @@
    "at": "2026-11-22T17:00:32+0000",
    "text": "Buyers open 80% of the proposals they go on to reject, Proposify found (2026). An open isn't interest. Time and return visits are. Recto shows the time on each page and how far they got. Someone who stopped at the price page is telling you something.",
    "link": "https://www.threads.com/@just.recto/post/DgDStHJlLPz"
-  },
-  {
-   "id": "18091808201288264",
-   "at": "2026-11-22T12:30:30+0000",
-   "text": "In Iyengar and Lepper's jam study (2000), a table of 24 jams drew more shoppers, but only 3% bought. With 6 jams, 30% did. Choice attracts. Too much choice stalls. Three packages in a proposal, not seven.",
-   "link": "https://www.threads.com/@just.recto/post/DgCzyvaFs-h"
   }
  ],
  "instagram": [
+  {
+   "id": "18093185678275654",
+   "at": "2026-12-03T15:01:01+0000",
+   "text": "Agencies in the ANA and 4A's study put an average of 11 people on a new-business pitch, and 18 when they were defending an existing account. Seven extra people, all of them not working on anything else. Before the next yes, count the chairs, not just the hours.",
+   "link": "https://www.instagram.com/p/DgfZw1Am1GX/",
+   "likes": 1,
+   "replies": 0,
+   "views": 11,
+   "reach": 6,
+   "saved": 0,
+   "shares": 0
+  },
   {
    "id": "18118525043147167",
    "at": "2026-12-01T15:00:50+0000",
@@ -713,18 +725,6 @@
    "reach": 104,
    "saved": 0,
    "shares": 3
-  },
-  {
-   "id": "17930071476421202",
-   "at": "2026-10-01T13:03:49+0000",
-   "text": "Every document has two sides. The client sees the work. You see everything else. #brandidentity #designstudio #recto #designagency",
-   "link": "https://www.instagram.com/p/Dd8-SUuiIT1/",
-   "likes": 4,
-   "replies": 0,
-   "views": 104,
-   "reach": 53,
-   "saved": 0,
-   "shares": 1
   }
  ]
 }
