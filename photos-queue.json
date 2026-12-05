@@ -2,19 +2,6 @@
   {
     "mood": "pitch",
     "kicker": "The Pitch",
-    "color": "stock",
-    "slides": [
-      {
-        "art": "coins",
-        "title": "Defending costs\ntwice what attacking does.",
-        "source": "ANA & 4A's, 2023"
-      }
-    ],
-    "text": "ANA and the 4A's put the average cost of a pitch at $406,092 for the incumbent agency and $204,461 for an outsider. Defending is the expensive side. The cheapest pitch is the one you never have to make, because the relationship never went cold."
-  },
-  {
-    "mood": "pitch",
-    "kicker": "The Pitch",
     "color": "ink",
     "slides": [
       {
