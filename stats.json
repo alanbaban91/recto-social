@@ -1,9 +1,15 @@
 {
- "updated": "2026-12-05T08:27:14+00:00",
+ "updated": "2026-12-05T20:54:49+00:00",
  "errors": [
   "Threads insights: 403: Application does not have permission for this action"
  ],
  "threads": [
+  {
+   "id": "18117679415142309",
+   "at": "2026-12-05T15:00:52+0000",
+   "text": "ANA and the 4A's put the average cost of a pitch at $406,092 for the incumbent agency and $204,461 for an outsider. Defending is the expensive side. The cheapest pitch is the one you never have to make, because the relationship never went cold.",
+   "link": "https://www.threads.com/@just.recto/post/DgkjVjHllzG"
+  },
   {
    "id": "18104504870434711",
    "at": "2026-12-03T15:01:13+0000",
@@ -237,15 +243,21 @@
    "at": "2026-11-22T19:30:29+0000",
    "text": "Defending costs double. ANA and the 4A's put the average cost of a pitch at $406,092 for the incumbent agency, against $204,461 for an outsider (2023). Keep the relationship warm enough that you never have to defend it.",
    "link": "https://www.threads.com/@just.recto/post/DgDj25XoNZj"
-  },
-  {
-   "id": "17908468185351190",
-   "at": "2026-11-22T17:00:32+0000",
-   "text": "Buyers open 80% of the proposals they go on to reject, Proposify found (2026). An open isn't interest. Time and return visits are. Recto shows the time on each page and how far they got. Someone who stopped at the price page is telling you something.",
-   "link": "https://www.threads.com/@just.recto/post/DgDStHJlLPz"
   }
  ],
  "instagram": [
+  {
+   "id": "18142261573727515",
+   "at": "2026-12-05T15:00:41+0000",
+   "text": "ANA and the 4A's put the average cost of a pitch at $406,092 for the incumbent agency and $204,461 for an outsider. Defending is the expensive side. The cheapest pitch is the one you never have to make, because the relationship never went cold.",
+   "link": "https://www.instagram.com/p/DgkjUH-lu69/",
+   "likes": 0,
+   "replies": 0,
+   "views": 5,
+   "reach": 3,
+   "saved": 0,
+   "shares": 0
+  },
   {
    "id": "18093185678275654",
    "at": "2026-12-03T15:01:01+0000",
@@ -713,18 +725,6 @@
    "reach": 120,
    "saved": 2,
    "shares": 2
-  },
-  {
-   "id": "17968811586155561",
-   "at": "2026-10-01T13:10:59+0000",
-   "text": "Here's what Just Recto does in 30 seconds.\n\nBuild your moodboard, deck or proposal. Send a link, not a PDF. Then see the moment your client opens it, how long they stayed, and where they stopped.\n\nNo more wondering if they saw the work.",
-   "link": "https://www.instagram.com/reel/Dd8_CrEPM-M/",
-   "likes": 6,
-   "replies": 0,
-   "views": 175,
-   "reach": 104,
-   "saved": 0,
-   "shares": 3
   }
  ]
 }
