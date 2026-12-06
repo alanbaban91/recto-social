@@ -1,1 +1,338 @@
-[]
+[
+  {
+    "mood": "page",
+    "text": "57% of reading time happens above the fold. Nielsen Norman Group's 2018 eye-tracking found it, and 74% inside the first two screenfuls. On a proposal read on screen, the top of page one is the expensive real estate. Put their problem and your answer there, not your logo and today's date."
+  },
+  {
+    "mood": "pitch",
+    "text": "A pitch deck gets about three minutes. DocSend's 2015 study with Harvard Business School's Tom Eisenmann measured 3 minutes 44 seconds on decks that went on to raise. By 2022, across 320 decks, it was just under three. Clients aren't more patient than investors. Write for the three minutes you'll get."
+  },
+  {
+    "mood": "product",
+    "text": "74% of viewing time lands in the first two screenfuls (NN/g, 2018). So the real question about any proposal is whether page one carries the rest. A Recto link shows how far each reader got and how long they stayed on every page. You stop guessing which page lost them."
+  },
+  {
+    "mood": "studio",
+    "text": "37 students estimated they'd finish their thesis in 33.9 days. It took 55.5. About 30% finished on time. Buehler, Griffin and Ross called it the planning fallacy (1994). Your timeline page has the same bias. Add the buffer before the client discovers you needed it."
+  },
+  {
+    "mood": "open",
+    "text": "Open Page: research says we underestimate our own deadlines by a lot. Designers, writers, studios: what's your multiplier? Double it, add a week, add a round? Share the rule you actually use, not the one you wish you used."
+  },
+  {
+    "mood": "late",
+    "text": "Better Proposals found proposals filled in from a CRM were made 83.6% faster than ones typed by hand (2020). Retyping the client's name, address and project into every document isn't attention to detail. It's just slow. Save the client once."
+  },
+  {
+    "mood": "page",
+    "text": "Hard-to-read type makes the task look harder. In Song and Schwarz's 2008 study, people read identical exercise instructions in a plain or a fussy font. In the fussy one, they guessed the routine would take almost twice as long and felt less like doing it. A scope set in hard type reads like a bigger project."
+  },
+  {
+    "mood": "pitch",
+    "text": "Defaults decide. Johnson and Goldstein (2003) compared countries where organ donation was the default with countries where people had to opt in. Consent ran near 100% in the first group and far lower in the second. The option you present first, and recommend, is the one most clients keep. Choose it on purpose."
+  },
+  {
+    "mood": "product",
+    "text": "Looking like yourself pays. Better Proposals' 2022 data found proposals sent from a custom domain converted 23.4% better. Consistency is the same idea on the page: in Recto your logos, colours and fonts live in one brand kit and apply to a whole document in one click."
+  },
+  {
+    "mood": "studio",
+    "text": "In Payoneer's global freelancer survey, women charged $22 an hour on average and men $24. 92 cents on the dollar. A rate card helps everyone: a price on a page is harder to talk down than a price said out loud on a call."
+  },
+  {
+    "mood": "script",
+    "text": "Kurdish uses ک and ی. Arabic uses ك and ي. On screen they look almost the same, but they're different characters. Mix them in a Kurdish document and search, spellcheck and copy-paste quietly break. Type Kurdish on a Kurdish keyboard layout, never an Arabic one."
+  },
+  {
+    "mood": "late",
+    "text": "Better Proposals found proposals with live chat converted 16.85% better (2020). Probably not because of the chat. Because the client could ask the small question before it turned into a reason to wait until next week. Be easy to reach from inside the document."
+  },
+  {
+    "mood": "page",
+    "text": "The Von Restorff effect, 1933: in a list of similar things, the one that's different is the one people remember. One red number on a page of black text works. Five red numbers is a page of noise. Decide which single thing on the page gets to be different."
+  },
+  {
+    "mood": "pitch",
+    "text": "Losses loom larger than gains. Kahneman and Tversky's research suggests losing something feels about twice as strong as gaining the same thing. A proposal can name the cost of waiting as clearly as the benefit of starting. Plainly, with real numbers, no fake deadlines."
+  },
+  {
+    "mood": "product",
+    "text": "Proposify found e-signed proposals closed 60% faster (2026). Every step between yes and signed is a chance for the deal to cool. In Recto the signature block and the payment schedule can sit on the page they just read, so the yes and the deposit happen in one place."
+  },
+  {
+    "mood": "studio",
+    "text": "Upwork's Freelance Forward 2023: 20% of freelancers used generative AI tools several times a week, against 9% of other professionals. The tools change every year. What clients pay for hasn't: judgment, taste, and someone who read the whole brief."
+  },
+  {
+    "mood": "open",
+    "text": "Open Page: in Aronson's 1966 study, a highly competent person who spilled coffee was rated more likeable than one who didn't. The pratfall effect. Have you ever won a client after admitting a mistake? Tell us how it went."
+  },
+  {
+    "mood": "late",
+    "text": "In 1968 Robert Zajonc showed that people tend to like things more simply because they've seen them before. A client who has seen your work six times before the pitch walks into the meeting half-convinced. Post the work. Then post it again."
+  },
+  {
+    "mood": "page",
+    "text": "Arabic-script typography justifies lines with kashida: the joining stroke between letters stretches, instead of the spaces between words growing. Kurdish or Arabic justified like English, with rivers of space, looks broken to a native reader. Stretch the joins, or don't justify at all."
+  },
+  {
+    "mood": "pitch",
+    "text": "Specific proof beats general proof. In a 2008 hotel study by Goldstein, Cialdini and Griskevicius, 'most guests reuse their towels' raised reuse from about 35% to 44%. 'Most guests who stayed in this room' reached 49%. A testimonial from a client like them beats a famous name they can't relate to."
+  },
+  {
+    "mood": "product",
+    "text": "Hick's law, 1952: the more options, the longer the decision. Two or three honest packages beat a menu of twelve line items. Recto pricing tables multiply and total themselves, so each option carries its real total and nobody reaches for a calculator mid-read."
+  },
+  {
+    "mood": "studio",
+    "text": "Payoneer found freelancers who mix hourly and project-based pricing charge more on average than those who stick to one. Project fees for the parts you can scope. Hourly for the parts nobody can. Say which is which in the proposal."
+  },
+  {
+    "mood": "script",
+    "text": "Punctuation turns around in Kurdish and Arabic: the comma is ، the question mark is ؟ and quotation marks are often « ». Paste English punctuation into a right-to-left line and it sits on the wrong side. Small marks. Instant tell of a rushed layout."
+  },
+  {
+    "mood": "late",
+    "text": "Nunes and Drèze gave car-wash customers a card needing 8 stamps, or a 10-stamp card with 2 already stamped. Same 8 washes. 34% finished the pre-stamped card, 19% the blank one (2006). Progress shown is progress felt. Start your timeline with what's already done."
+  },
+  {
+    "mood": "page",
+    "text": "In 2010 Nielsen Norman Group found 80% of viewing time stayed above the fold. By 2018 it was 57%. People scroll more than they used to, and attention still drops sharply after the first screen. Design page one like it's the only page. Then earn the scroll."
+  },
+  {
+    "mood": "pitch",
+    "text": "Same numbers, different frame. In Tversky and Kahneman's 1981 study, 72% chose a plan described as saving 200 of 600 people. Described as 400 dying, most chose the risky alternative instead. 'You keep 80% of the budget' and 'you lose 20%' are not the same sentence."
+  },
+  {
+    "mood": "product",
+    "text": "Buell and Norton (2011) found people valued a service more when they could see the work behind it, even when it made them wait. They called it the labor illusion. A Recto scope block lays out every phase and deliverable, so the client sees the work before they see the price."
+  },
+  {
+    "mood": "studio",
+    "text": "In ANA and 4A's research, 34% of marketers said agency reviews disrupted their daily work, and 28% saw campaign launches delayed (2023). Pitching costs the client too. Remember that when the brief lands at 6pm on a Thursday, and answer like a partner, not a supplier."
+  },
+  {
+    "mood": "open",
+    "text": "Open Page: DocSend found investors spent just under three minutes on a pitch deck (2022, 320 decks). Presenters and studios: if you could keep only one slide from your last deck, which would it be? Tell us what's on it."
+  },
+  {
+    "mood": "late",
+    "text": "The IKEA effect: Norton, Mochon and Ariely found people valued things they built themselves more than identical ready-made ones (2012). Give the client one real decision inside the proposal. People defend what they helped make."
+  },
+  {
+    "mood": "page",
+    "text": "Arabic-script letters reach further above and below the line than Latin ones. Set Kurdish with English line spacing and the dots and tails start to collide. Open the leading until every line has its own air, even if the English beside it looks a little loose."
+  },
+  {
+    "mood": "pitch",
+    "text": "What clients hope a new agency will bring, in ANA and 4A's research: better sales (46%), better brand perception (45%), a new strategic direction (44%), cost savings (40%). Pick the one you'll actually move. Say how you'll measure it. Put the number on page one."
+  },
+  {
+    "mood": "product",
+    "text": "Iraq's 2005 constitution names Arabic and Kurdish as the country's two official languages. A studio in Erbil or Sulaymaniyah often needs both on one page. Recto has 60+ commercial fonts including Arabic and Kurdish faces, and any text box can run right-to-left."
+  },
+  {
+    "mood": "studio",
+    "text": "The planning fallacy has a twin. Buehler and colleagues found outside observers tend to predict other people's deadlines too pessimistically. So when a client says it'll take forever and you say two days, you're both off. The honest number sits between your hope and their fear."
+  },
+  {
+    "mood": "script",
+    "text": "In 1932 Celadet Bedirxan launched Hawar in Damascus, and with it the Latin alphabet Kurmanji still uses. Sorani kept the Arabic-based script and shaped it to fit Kurdish sounds. Two alphabets, one people. Kurdish designers have been doing bilingual layouts for nearly a century."
+  },
+  {
+    "mood": "late",
+    "text": "The pratfall effect has a catch. In Aronson's study, the spilled coffee only made the highly competent person more likeable. For the average performer, it made things worse. Admit the small mistake after you've shown the big skill, not before."
+  },
+  {
+    "mood": "page",
+    "text": "ALL CAPS reads slower. Miles Tinker and Donald Paterson's reading studies, starting in the 1920s, found text set in capitals took longer to read than lowercase, because every word becomes the same rectangle. Caps for a three-word label. Never for a paragraph of terms."
+  },
+  {
+    "mood": "pitch",
+    "text": "When a client swaps agencies, the old and new one are often paid at the same time during the handover. ANA and 4A's put that overlap at $72,718 on average (2023). Switching isn't free for them either. Challengers: show the handover plan. Incumbents: remember it exists."
+  },
+  {
+    "mood": "product",
+    "text": "'Can you send it as a Word file?' usually means 'I need to say something about paragraph four.' In Recto, clients pin a comment to the exact spot on the page without making an account. They get to point. You get to stop decoding."
+  },
+  {
+    "mood": "studio",
+    "text": "Payoneer's 2015 survey: almost half of freelancers charged under $10 an hour, and 18% charged more than $30. The distance between those two groups is rarely talent. It's positioning, paperwork, and the nerve to write the number down."
+  },
+  {
+    "mood": "open",
+    "text": "Open Page: research suggests losing feels about twice as strong as winning. Do you ever write down what the client loses by waiting, or does that feel like a sales trick? Where's your line? Tell us."
+  },
+  {
+    "mood": "late",
+    "text": "Hofstadter's law: it always takes longer than you expect, even when you take Hofstadter's law into account. Douglas Hofstadter wrote it in 1979, half as a joke. Every studio calendar proves it at least twice a year."
+  },
+  {
+    "mood": "page",
+    "text": "Accessibility guidelines (WCAG) ask for a contrast ratio of at least 4.5:1 for normal body text. Pale grey on cream often fails. A proposal that's hard to read is a proposal that's easy to put down, and the person squinting at it might be the one with the budget."
+  },
+  {
+    "mood": "pitch",
+    "text": "In Dennis Regan's 1971 study, people who'd been given an unasked-for soft drink bought about twice as many raffle tickets from the person who gave it. Reciprocity. Give something useful before you ask: a sharp observation, a quick audit, a better question. A free thought, never free work."
+  },
+  {
+    "mood": "product",
+    "text": "Recto Studio is $15 for one month, $39 for three, $135 for a year. Pay with FIB, SuperQi, FastPay or crypto; cards are coming soon. Start with 7 days free, no card needed. That's the whole pricing page. We'd like yours to be that clear too. justrecto.com"
+  },
+  {
+    "mood": "studio",
+    "text": "A good brief answers five questions: who it's for, what should change, by when, for how much, and who decides. The bad ones answer zero and ask for 'something fresh'. Before quoting, send the five questions back. The reply tells you more than the brief did."
+  },
+  {
+    "mood": "script",
+    "text": "In Sorani, ە is its own letter, the vowel 'e'. It's not the Arabic ه. Fonts built only for Arabic often draw it wrong or not at all, and a Kurdish reader notices in the first line. Recto warns you when a font can't show a Kurdish letter and suggests one that can."
+  },
+  {
+    "mood": "late",
+    "text": "Proposify found more than one stakeholder viewing a proposal came with a 20% higher close rate (2026). The second reader is usually the one with the budget. They never sat in your meeting. Page one should explain the project to someone who wasn't there."
+  },
+  {
+    "mood": "page",
+    "text": "A contents page with page numbers lets a busy reader jump to the price and back. Proposify found winning proposals averaged 7 sections (2026). Seven sections need a map. Give them one, even on a ten-page document."
+  },
+  {
+    "mood": "pitch",
+    "text": "DocSend's 2015 study found investors spent the most time on the financials, the team and the competition slides. Clients read proposals the same way: who's doing it and what it costs. Make the people page and the price page the best-designed pages in the document."
+  },
+  {
+    "mood": "product",
+    "text": "Recto timeline blocks show phases and dates on the page, so 'when will it be done?' has an answer before anyone asks. The planning fallacy says your first guess is optimistic. Put the buffer inside the timeline, where it looks like planning, not an excuse."
+  },
+  {
+    "mood": "studio",
+    "text": "The deposit conversation is easier when it isn't a conversation. Put the split on the page: 40% to start, 30% at the midpoint, 30% on delivery, or whatever's yours. Clients rarely argue with a payment schedule. They argue with an awkward email."
+  },
+  {
+    "mood": "open",
+    "text": "Open Page: Kurdistan's creative scene is small enough that everyone knows everyone. Studios, designers, writers here: who gave you your first real break, and what did they see in your work? Tag them if they're on Threads."
+  },
+  {
+    "mood": "late",
+    "text": "Labor illusion, again: people trust results more when they see the effort. A one-line quote with a big number looks expensive. The same number under six clear phases looks like a plan. You didn't change the price. You showed the work."
+  },
+  {
+    "mood": "page",
+    "text": "Margins aren't wasted space. They're where thumbs hold a printed page and where the eye rests on a screen. Narrow margins make a document feel crowded before a single word is read. When in doubt, give the text less width, not less air."
+  },
+  {
+    "mood": "pitch",
+    "text": "A rate card with three tiers tends to sell the middle one. The cheapest feels risky, the top one feels like a stretch, the middle feels sensible. Itamar Simonson called it the compromise effect (1989). Design the middle tier as the one you want to sell."
+  },
+  {
+    "mood": "product",
+    "text": "Share a Recto link and it opens as a magazine spread, a page-turning book or plain slides. Same document, three ways to meet it. A rate card reads well as a single page. A case study reads well as a spread. A pitch reads well as slides. You choose."
+  },
+  {
+    "mood": "studio",
+    "text": "Writers and designers quote the same project very differently. Writers count words. Designers count rounds. Clients count neither: they count how sure you sound. Whatever you count, write it down, and stop apologising for the number."
+  },
+  {
+    "mood": "script",
+    "text": "Bilingual headlines rarely match in length. Kurdish might need more words than the English, or fewer. Don't force them into the same box. Let each language set its own line, and align them by meaning and weight, not by width."
+  },
+  {
+    "mood": "late",
+    "text": "Reciprocity has limits. Regan's soft drink worked because it was small and unasked-for. A 40-page free strategy is not a gift. It's unpaid work the client didn't request and won't value. Give an insight. Charge for the strategy."
+  },
+  {
+    "mood": "page",
+    "text": "Title Case For Every Word puts a capital bump in the middle of every phrase. Sentence case lets the line read like a line. Most newspapers set their headlines that way for a reason: it reads like someone talking, not someone announcing."
+  },
+  {
+    "mood": "pitch",
+    "text": "The best proposals open with the client's words. Quote the brief, or the problem they described in the meeting, before you say anything about yourself. It proves you listened, and it makes page one about them. It costs nothing but attention."
+  },
+  {
+    "mood": "product",
+    "text": "The identity you spent three weeks on deserves better than a screenshot. Paste straight from Illustrator onto a Recto page, and it goes into the proposal exactly as you made it. The work should look as good in the pitch as it did on your screen."
+  },
+  {
+    "mood": "studio",
+    "text": "Loss aversion works on freelancers too. We keep the bad client because losing the income feels worse than the stress feels good to drop. Run the numbers once: hours, revisions, late invoices. Sometimes the bravest business decision is a polite goodbye."
+  },
+  {
+    "mood": "open",
+    "text": "Open Page: Arabic and Kurdish are both official languages of Iraq, yet so much design work here is English-only. Designers: when did you last set a proposal in Kurdish? What made you choose, or not?"
+  },
+  {
+    "mood": "late",
+    "text": "Specific beats famous, even in testimonials. 'They turned our 40-page deck into 12' is worth more than 'Great to work with' from a household name. Ask happy clients one question: what changed after we worked together? Quote the answer."
+  },
+  {
+    "mood": "page",
+    "text": "Every page should answer one question. Page one: what's the problem? Page two: what will you do? Somewhere: how much, by when, and who signs. If a page answers no question, it's decoration. If it answers three, it's three pages."
+  },
+  {
+    "mood": "pitch",
+    "text": "A follow-up should add something. A new idea, a relevant example, a date that's getting close. 'Just checking in' adds nothing and asks for a reply. The best second email gives the client a reason to open the proposal again."
+  },
+  {
+    "mood": "product",
+    "text": "Your proposal has the price on page eight. Recto shows you if the client reached page eight, and how long they stayed. If everyone stops at page five, the problem isn't the price. It's page five."
+  },
+  {
+    "mood": "studio",
+    "text": "Studios that win steady work tend to say the same thing about it: the clients came from other clients. Word of mouth isn't magic. It's a good project, a clean handover and a reason for the client to mention you. Make the last page of every project as good as the first."
+  },
+  {
+    "mood": "script",
+    "text": "Right-to-left isn't only for words. Arrows, progress bars and 'next' buttons flip direction in a Kurdish or Arabic layout, because 'forward' points left. A mirrored layout with a left-to-right arrow in it reads like a typo."
+  },
+  {
+    "mood": "late",
+    "text": "The mere exposure effect works quietly. A client who's seen your name in their feed for six months doesn't remember the posts. They just feel like they know you. That's what consistency buys: not likes, familiarity."
+  },
+  {
+    "mood": "page",
+    "text": "A good case study fits on one page: the problem in one line, the decision you made, the result with one number, and one quote. If it needs four pages, it's not a case study yet. It's a project diary."
+  },
+  {
+    "mood": "pitch",
+    "text": "Agencies that win reviews often get one thing right before the pitch: they ask to talk to the people who'll use the work, not only the people who wrote the brief. The insight that wins rarely lives in the RFP."
+  },
+  {
+    "mood": "product",
+    "text": "When you send a client their budget, their strategy and their launch dates, that's not your content to leak. Recto documents are end-to-end encrypted and private until you publish a link."
+  },
+  {
+    "mood": "studio",
+    "text": "Two invoices, same amount, same client. One says 'Due on receipt'. The other has a date, the bank details, a clear line for each deliverable and your signature. Guess which one gets paid first. The paperwork is part of the work."
+  },
+  {
+    "mood": "open",
+    "text": "Open Page: what's the best question a client ever asked you in a pitch meeting? The one that showed they understood what you do. Share it, and tell us how you answered."
+  },
+  {
+    "mood": "late",
+    "text": "The planning fallacy, the IKEA effect, loss aversion, reciprocity: none of it is a trick. It's just how people read a page. A good proposal doesn't manipulate any of it. It respects it."
+  },
+  {
+    "mood": "page",
+    "text": "Hierarchy on a Kurdish page works the same as in English, but the eye starts top right. Put the most important element where the reader starts: top right for Kurdish and Arabic, top left for English. In a bilingual document, both corners matter."
+  },
+  {
+    "mood": "pitch",
+    "text": "Better Proposals found a branded proposal link raised the chance of winning by up to 13.4% (2020). Small signals of care add up: your domain, your fonts, the client's logo spelled right. Nobody wins on a link. Plenty lose on sloppiness."
+  },
+  {
+    "mood": "product",
+    "text": "The case study you'll make 'when things calm down' rarely gets made. folio, new in Recto Studio, changes the maths: upload a finished identity, and one click turns it into an animated presentation page in that brand, built on your device and downloaded as one file."
+  },
+  {
+    "mood": "studio",
+    "text": "Not every 'no' is about you. ANA and 4A's research found 2 in 3 clients kept their incumbent agency after a review. Many reviews are run to renegotiate, not to replace. Pitch anyway if it's worth it. Just don't count the money before the decision."
+  },
+  {
+    "mood": "script",
+    "text": "A good bilingual document picks a lead language for each page and lets the other follow. Two equal columns fighting for attention means neither gets read properly. Decide who the page is mainly for, and set the second language with care, not equal size."
+  },
+  {
+    "mood": "late",
+    "text": "Make the document you'd want to receive at 11pm, tired, on your phone. Short paragraphs. One clear number. A next step you can say yes to. Most proposals are read exactly like that."
+  }
+]
