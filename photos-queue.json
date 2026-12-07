@@ -2,19 +2,6 @@
   {
     "mood": "pitch",
     "kicker": "The Pitch",
-    "color": "ink",
-    "slides": [
-      {
-        "art": "jars",
-        "title": "More choice.\nFewer yeses.",
-        "source": "Iyengar & Lepper, 2000"
-      }
-    ],
-    "text": "The bigger table drew more shoppers. The smaller one sold more jam. In Iyengar and Lepper's study, 3% bought from 24 options and 30% from 6. Later research argues about how far the effect goes, but every studio knows the feeling of a client lost between seven packages. Offer three."
-  },
-  {
-    "mood": "pitch",
-    "kicker": "The Pitch",
     "color": "stock",
     "slides": [
       {

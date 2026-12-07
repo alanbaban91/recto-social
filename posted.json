@@ -2068,5 +2068,23 @@
     "posted_at": "2026-12-07T12:30:36.472221+00:00",
     "mood": "studio",
     "text": "37 students estimated they'd finish their thesis in 33.9 days. It took 55.5. About 30% finished on time. Buehler, Griffin and Ross called it the planning fallacy (1994). Your timeline page has the same bias. Add the buffer before the client discovers you needed it."
+  },
+  {
+    "ids": [
+      "18135378196830000"
+    ],
+    "posted_at": "2026-12-07T15:00:59.433675+00:00",
+    "mood": "pitch",
+    "kicker": "The Pitch",
+    "color": "ink",
+    "slides": [
+      {
+        "art": "jars",
+        "title": "More choice.\nFewer yeses.",
+        "source": "Iyengar & Lepper, 2000"
+      }
+    ],
+    "text": "The bigger table drew more shoppers. The smaller one sold more jam. In Iyengar and Lepper's study, 3% bought from 24 options and 30% from 6. Later research argues about how far the effect goes, but every studio knows the feeling of a client lost between seven packages. Offer three.",
+    "ig_id": "18141661501645003"
   }
 ]
