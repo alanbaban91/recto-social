@@ -1,9 +1,39 @@
 {
- "updated": "2026-12-07T08:57:22+00:00",
+ "updated": "2026-12-08T02:35:45+00:00",
  "errors": [
   "Threads insights: 403: Application does not have permission for this action"
  ],
  "threads": [
+  {
+   "id": "18124638706815269",
+   "at": "2026-12-07T19:34:34+0000",
+   "text": "Better Proposals found proposals filled in from a CRM were made 83.6% faster than ones typed by hand (2020). Retyping the client's name, address and project into every document isn't attention to detail. It's just slow. Save the client once.",
+   "link": "https://www.threads.com/@just.recto/post/DgqMP05FDhv"
+  },
+  {
+   "id": "18127051778075222",
+   "at": "2026-12-07T17:00:42+0000",
+   "text": "Open Page: research says we underestimate our own deadlines by a lot. Designers, writers, studios: what's your multiplier? Double it, add a week, add a round? Share the rule you actually use, not the one you wish you used.",
+   "link": "https://www.threads.com/@just.recto/post/Dgp6o_Wm37S"
+  },
+  {
+   "id": "18135378196830000",
+   "at": "2026-12-07T15:00:56+0000",
+   "text": "The bigger table drew more shoppers. The smaller one sold more jam. In Iyengar and Lepper's study, 3% bought from 24 options and 30% from 6. Later research argues about how far the effect goes, but every studio knows the feeling of a client lost between seven packages. Offer three.",
+   "link": "https://www.threads.com/@just.recto/post/Dgps7yUFNN8"
+  },
+  {
+   "id": "18118762073335887",
+   "at": "2026-12-07T12:30:34+0000",
+   "text": "37 students estimated they'd finish their thesis in 33.9 days. It took 55.5. About 30% finished on time. Buehler, Griffin and Ross called it the planning fallacy (1994). Your timeline page has the same bias. Add the buffer before the client discovers you needed it.",
+   "link": "https://www.threads.com/@just.recto/post/DgpbuiXFJ-x"
+  },
+  {
+   "id": "18149461702597653",
+   "at": "2026-12-07T10:00:38+0000",
+   "text": "74% of viewing time lands in the first two screenfuls (NN/g, 2018). So the real question about any proposal is whether page one carries the rest. A Recto link shows how far each reader got and how long they stayed on every page. You stop guessing which page lost them.",
+   "link": "https://www.threads.com/@just.recto/post/DgpKkWnFv_N"
+  },
   {
    "id": "18211788883370467",
    "at": "2026-12-07T07:30:26+0000",
@@ -213,39 +243,21 @@
    "at": "2026-11-23T19:30:36+0000",
    "text": "In the UK, the Late Payment of Commercial Debts (Interest) Act 1998 lets small businesses charge 8% above the Bank of England base rate on late business-to-business invoices. Wherever you work, put your late-payment terms in writing before the work starts.",
    "link": "https://www.threads.com/@just.recto/post/DgGIqeViTYb"
-  },
-  {
-   "id": "18089731382319196",
-   "at": "2026-11-23T17:00:45+0000",
-   "text": "Proposify's average proposal takes 17 minutes to create (2026). Speed only helps if it still looks like you. Recto templates start from your brand kit: logos, colours and fonts applied to the whole document in one click.",
-   "link": "https://www.threads.com/@just.recto/post/DgF3hCcnJdQ"
-  },
-  {
-   "id": "18224730688344647",
-   "at": "2026-11-23T15:00:59+0000",
-   "text": "A yes takes time. Buyers spent 25.3 minutes on the proposals they signed and 15.8 on the ones they turned down, across 742,137 proposals in Proposify's data. Reading time is the closest thing to a heartbeat a proposal has. On a Recto link you can see it, page by page.",
-   "link": "https://www.threads.com/@just.recto/post/DgFp0bhkSEW"
-  },
-  {
-   "id": "18137158543764444",
-   "at": "2026-11-23T12:30:47+0000",
-   "text": "Dan Ariely's decoy test: web-only $59, print-only $125, print and web $125. 84% chose print and web. Remove the print-only option, which nobody chose, and only 32% did. The option nobody picks still shapes the choice. Design your middle package with care.",
-   "link": "https://www.threads.com/@just.recto/post/DgFYn1EoBGX"
-  },
-  {
-   "id": "18176089471457207",
-   "at": "2026-11-23T10:00:39+0000",
-   "text": "Nielsen Norman Group's eye-tracking found people scan pages in an F shape: across the top, across again, then down the left edge. So the first words of each line matter most. 'Deposit: 40%' gets read. 'We would kindly ask for a deposit of 40%' gets skipped.",
-   "link": "https://www.threads.com/@just.recto/post/DgFHcNim_fV"
-  },
-  {
-   "id": "18657249769017436",
-   "at": "2026-11-23T07:30:31+0000",
-   "text": "Daniel Kahneman's peak-end rule: we judge an experience mostly by its most intense moment and by how it ends. A proposal ends on terms, a payment schedule and a signature. Make the last page as considered as the cover.",
-   "link": "https://www.threads.com/@just.recto/post/DgE2Qd1oCAA"
   }
  ],
  "instagram": [
+  {
+   "id": "18141661501645003",
+   "at": "2026-12-07T15:00:46+0000",
+   "text": "The bigger table drew more shoppers. The smaller one sold more jam. In Iyengar and Lepper's study, 3% bought from 24 options and 30% from 6. Later research argues about how far the effect goes, but every studio knows the feeling of a client lost between seven packages. Offer three.",
+   "link": "https://www.instagram.com/p/Dgps6hElBDr/",
+   "likes": 0,
+   "replies": 0,
+   "views": 9,
+   "reach": 6,
+   "saved": 0,
+   "shares": 0
+  },
   {
    "id": "18142261573727515",
    "at": "2026-12-05T15:00:41+0000",
@@ -713,18 +725,6 @@
    "reach": 211,
    "saved": 0,
    "shares": 3
-  },
-  {
-   "id": "17921367732441489",
-   "at": "2026-10-02T09:27:54+0000",
-   "text": "Just Recto. Just The Work!. #recto #designagency #artdirector #creativedirector #graphicdesigners",
-   "link": "https://www.instagram.com/reel/Dd_KVyYJFqm/",
-   "likes": 7,
-   "replies": 2,
-   "views": 240,
-   "reach": 120,
-   "saved": 2,
-   "shares": 2
   }
  ]
 }
