@@ -2182,5 +2182,23 @@
     "posted_at": "2026-12-09T12:30:38.661351+00:00",
     "mood": "studio",
     "text": "Upwork's Freelance Forward 2023: 20% of freelancers used generative AI tools several times a week, against 9% of other professionals. The tools change every year. What clients pay for hasn't: judgment, taste, and someone who read the whole brief."
+  },
+  {
+    "ids": [
+      "18499682323107746"
+    ],
+    "posted_at": "2026-12-09T15:01:01.265352+00:00",
+    "mood": "pitch",
+    "kicker": "The Pitch",
+    "color": "stock",
+    "slides": [
+      {
+        "art": "snail",
+        "title": "The slow proposal\ngets the slow yes.",
+        "source": "Better Proposals, 2020"
+      }
+    ],
+    "text": "The meeting went well. Everyone was excited. Then the proposal took four days. Better Proposals found proposals sent within 24 hours were signed in about 6 days, and those sent three or four days later took almost 12. Excitement has a shelf life. Send while it's fresh.",
+    "ig_id": "18131455535298213"
   }
 ]

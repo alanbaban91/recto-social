@@ -2,19 +2,6 @@
   {
     "mood": "pitch",
     "kicker": "The Pitch",
-    "color": "stock",
-    "slides": [
-      {
-        "art": "snail",
-        "title": "The slow proposal\ngets the slow yes.",
-        "source": "Better Proposals, 2020"
-      }
-    ],
-    "text": "The meeting went well. Everyone was excited. Then the proposal took four days. Better Proposals found proposals sent within 24 hours were signed in about 6 days, and those sent three or four days later took almost 12. Excitement has a shelf life. Send while it's fresh."
-  },
-  {
-    "mood": "pitch",
-    "kicker": "The Pitch",
     "color": "ink",
     "slides": [
       {
