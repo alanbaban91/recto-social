@@ -1,9 +1,33 @@
 {
- "updated": "2026-12-08T19:05:01+00:00",
+ "updated": "2026-12-09T11:59:14+00:00",
  "errors": [
   "Threads insights: 403: Application does not have permission for this action"
  ],
  "threads": [
+  {
+   "id": "18112933348944271",
+   "at": "2026-12-09T10:00:49+0000",
+   "text": "Proposify found e-signed proposals closed 60% faster (2026). Every step between yes and signed is a chance for the deal to cool. In Recto the signature block and the payment schedule can sit on the page they just read, so the yes and the deposit happen in one place.",
+   "link": "https://www.threads.com/@just.recto/post/DguULN0FUSR"
+  },
+  {
+   "id": "17889364722543311",
+   "at": "2026-12-09T07:30:32+0000",
+   "text": "Losses loom larger than gains. Kahneman and Tversky's research suggests losing something feels about twice as strong as gaining the same thing. A proposal can name the cost of waiting as clearly as the benefit of starting. Plainly, with real numbers, no fake deadlines.",
+   "link": "https://www.threads.com/@just.recto/post/DguC-fUEUBk"
+  },
+  {
+   "id": "18023843546957326",
+   "at": "2026-12-09T05:00:45+0000",
+   "text": "The Von Restorff effect, 1933: in a list of similar things, the one that's different is the one people remember. One red number on a page of black text works. Five red numbers is a page of noise. Decide which single thing on the page gets to be different.",
+   "link": "https://www.threads.com/@just.recto/post/Dgtx1ciGydV"
+  },
+  {
+   "id": "18158552266529623",
+   "at": "2026-12-08T19:30:34+0000",
+   "text": "Better Proposals found proposals with live chat converted 16.85% better (2020). Probably not because of the chat. Because the client could ask the small question before it turned into a reason to wait until next week. Be easy to reach from inside the document.",
+   "link": "https://www.threads.com/@just.recto/post/DgswleuGETV"
+  },
   {
    "id": "18221349079315319",
    "at": "2026-12-08T17:00:48+0000",
@@ -219,30 +243,6 @@
    "at": "2026-11-25T10:00:35+0000",
    "text": "George Miller's 1956 'magical number seven' is quoted everywhere. Later research by Nelson Cowan (2001) puts working memory closer to four chunks. Four packages, four steps, four numbers on a slide. Past that, people stop holding and start skimming.",
    "link": "https://www.threads.com/@just.recto/post/DgKRBVikaeG"
-  },
-  {
-   "id": "18136602505705619",
-   "at": "2026-11-25T07:30:33+0000",
-   "text": "Presenters: the '7% words, 38% voice, 55% body language' rule comes from Albert Mehrabian's 1967 experiments on single words carrying feelings. Mehrabian has said it doesn't apply to ordinary communication. Your words matter. Put them on the page, not just in the room.",
-   "link": "https://www.threads.com/@just.recto/post/DgJ_2lbFt-Z"
-  },
-  {
-   "id": "18103069364089185",
-   "at": "2026-11-25T05:00:38+0000",
-   "text": "Open Page: 62% of clients in ANA and 4A's research named price as the top factor when choosing an agency. So: price on page one, or make them read the thinking first? Make your case. We'll read every one.",
-   "link": "https://www.threads.com/@just.recto/post/DgJuspJGxJ-"
-  },
-  {
-   "id": "18093022517248373",
-   "at": "2026-11-24T19:30:34+0000",
-   "text": "One in four incumbent agencies declined to take part in a pitch to keep their client's business, according to ANA and 4A's research (2023). Walking away from a review is a decision, not a defeat.",
-   "link": "https://www.threads.com/@just.recto/post/DgItdzQD1c-"
-  },
-  {
-   "id": "18118389446036748",
-   "at": "2026-11-24T17:00:34+0000",
-   "text": "Proposify found proposals that went through three rounds of revisions closed 45% more often (2026). Revisions are normal. Version chaos isn't. A Recto link updates when you edit, so the client always opens the latest version and nobody asks for v4_FINAL.",
-   "link": "https://www.threads.com/@just.recto/post/DgIcTCOINiE"
   }
  ],
  "instagram": [
@@ -253,8 +253,8 @@
    "link": "https://www.instagram.com/p/Dgps6hElBDr/",
    "likes": 0,
    "replies": 0,
-   "views": 11,
-   "reach": 7,
+   "views": 14,
+   "reach": 9,
    "saved": 0,
    "shares": 0
   },
@@ -277,8 +277,8 @@
    "link": "https://www.instagram.com/p/DgfZw1Am1GX/",
    "likes": 1,
    "replies": 0,
-   "views": 15,
-   "reach": 9,
+   "views": 17,
+   "reach": 10,
    "saved": 0,
    "shares": 0
   },
