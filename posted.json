@@ -2216,5 +2216,13 @@
     "posted_at": "2026-12-09T19:30:34.707198+00:00",
     "mood": "late",
     "text": "In 1968 Robert Zajonc showed that people tend to like things more simply because they've seen them before. A client who has seen your work six times before the pitch walks into the meeting half-convinced. Post the work. Then post it again."
+  },
+  {
+    "ids": [
+      "18106492208529582"
+    ],
+    "posted_at": "2026-12-10T05:00:42.606616+00:00",
+    "mood": "page",
+    "text": "Arabic-script typography justifies lines with kashida: the joining stroke between letters stretches, instead of the spaces between words growing. Kurdish or Arabic justified like English, with rivers of space, looks broken to a native reader. Stretch the joins, or don't justify at all."
   }
 ]
