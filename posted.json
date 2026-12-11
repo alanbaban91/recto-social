@@ -2296,5 +2296,23 @@
     "posted_at": "2026-12-11T12:31:36.991381+00:00",
     "mood": "studio",
     "text": "In ANA and 4A's research, 34% of marketers said agency reviews disrupted their daily work, and 28% saw campaign launches delayed (2023). Pitching costs the client too. Remember that when the brief lands at 6pm on a Thursday, and answer like a partner, not a supplier."
+  },
+  {
+    "ids": [
+      "18136298788701439"
+    ],
+    "posted_at": "2026-12-11T15:01:03.768921+00:00",
+    "mood": "pitch",
+    "kicker": "The Pitch",
+    "color": "ink",
+    "slides": [
+      {
+        "art": "tag",
+        "title": "They say they buy ideas.\nThen they read the price.",
+        "source": "ANA & 4A's, 2023"
+      }
+    ],
+    "text": "Clients in ANA and 4A's research named cost and price as the top factor in choosing an agency (62%), well ahead of creative execution (45%), the big idea (36%) and reputation (35%). The work gets you shortlisted. A clear, confident price page gets you picked.",
+    "ig_id": "17960518479273678"
   }
 ]
