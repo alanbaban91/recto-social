@@ -2410,5 +2410,24 @@
     "posted_at": "2026-12-13T12:30:33.892724+00:00",
     "mood": "studio",
     "text": "Payoneer's 2015 survey: almost half of freelancers charged under $10 an hour, and 18% charged more than $30. The distance between those two groups is rarely talent. It's positioning, paperwork, and the nerve to write the number down."
+  },
+  {
+    "ids": [
+      "18170382310494767"
+    ],
+    "posted_at": "2026-12-13T15:01:05.858566+00:00",
+    "mood": "studio",
+    "kicker": "Studio Life",
+    "color": "stock",
+    "slides": [
+      {
+        "art": "coin",
+        "title": "Most of us have chased\nmoney we already earned.",
+        "source": "Freelancers Union",
+        "sub": "of freelancers have had trouble getting paid\nat some point. Freelancers Union surveyed 5,358."
+      }
+    ],
+    "text": "If it has happened to you, you're in the majority. Freelancers Union surveyed 5,358 freelancers: 71% had trouble getting paid at some point in their career. It isn't a sign you're bad at business. It's a sign the paperwork has to do more of the work: deposits, due dates, terms in writing.",
+    "ig_id": "17888086419652154"
   }
 ]
