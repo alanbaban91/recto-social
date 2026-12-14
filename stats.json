@@ -1,9 +1,27 @@
 {
- "updated": "2026-12-13T22:17:08+00:00",
+ "updated": "2026-12-14T14:54:31+00:00",
  "errors": [
   "Threads insights: 403: Application does not have permission for this action"
  ],
  "threads": [
+  {
+   "id": "18136273327685065",
+   "at": "2026-12-14T12:30:37+0000",
+   "text": "Recto Studio is $15 for one month, $39 for three, $135 for a year. Pay with FIB, SuperQi, FastPay or crypto; cards are coming soon. Start with 7 days free, no card needed. That's the whole pricing page. We'd like yours to be that clear too. justrecto.com",
+   "link": "https://www.threads.com/@just.recto/post/Dg7dS-clkhj"
+  },
+  {
+   "id": "17945922294399926",
+   "at": "2026-12-14T10:00:41+0000",
+   "text": "In Dennis Regan's 1971 study, people who'd been given an unasked-for soft drink bought about twice as many raffle tickets from the person who gave it. Reciprocity. Give something useful before you ask: a sharp observation, a quick audit, a better question. A free thought, never free work.",
+   "link": "https://www.threads.com/@just.recto/post/Dg7MIx1EZGQ"
+  },
+  {
+   "id": "18010121021793282",
+   "at": "2026-12-14T07:30:38+0000",
+   "text": "Accessibility guidelines (WCAG) ask for a contrast ratio of at least 4.5:1 for normal body text. Pale grey on cream often fails. A proposal that's hard to read is a proposal that's easy to put down, and the person squinting at it might be the one with the budget.",
+   "link": "https://www.threads.com/@just.recto/post/Dg6692um5H9"
+  },
   {
    "id": "17993657964110235",
    "at": "2026-12-13T19:30:37+0000",
@@ -225,24 +243,6 @@
    "at": "2026-12-08T10:00:41+0000",
    "text": "Looking like yourself pays. Better Proposals' 2022 data found proposals sent from a custom domain converted 23.4% better. Consistency is the same idea on the page: in Recto your logos, colours and fonts live in one brand kit and apply to a whole document in one click.",
    "link": "https://www.threads.com/@just.recto/post/DgrvXgelidt"
-  },
-  {
-   "id": "18029777951874390",
-   "at": "2026-12-08T07:31:27+0000",
-   "text": "Defaults decide. Johnson and Goldstein (2003) compared countries where organ donation was the default with countries where people had to opt in. Consent ran near 100% in the first group and far lower in the second. The option you present first, and recommend, is the one most clients keep. Choose it on purpose.",
-   "link": "https://www.threads.com/@just.recto/post/DgreTQtIS2Y"
-  },
-  {
-   "id": "18142055401730925",
-   "at": "2026-12-08T05:01:43+0000",
-   "text": "Hard-to-read type makes the task look harder. In Song and Schwarz's 2008 study, people read identical exercise instructions in a plain or a fussy font. In the fussy one, they guessed the routine would take almost twice as long and felt less like doing it. A scope set in hard type reads like a bigger project.",
-   "link": "https://www.threads.com/@just.recto/post/DgrNJxyFBTQ"
-  },
-  {
-   "id": "18124638706815269",
-   "at": "2026-12-07T19:34:34+0000",
-   "text": "Better Proposals found proposals filled in from a CRM were made 83.6% faster than ones typed by hand (2020). Retyping the client's name, address and project into every document isn't attention to detail. It's just slow. Save the client once.",
-   "link": "https://www.threads.com/@just.recto/post/DgqMP05FDhv"
   }
  ],
  "instagram": [
@@ -253,8 +253,8 @@
    "link": "https://www.instagram.com/p/Dg5JrnWFM9B/",
    "likes": 0,
    "replies": 0,
-   "views": 6,
-   "reach": 2,
+   "views": 8,
+   "reach": 3,
    "saved": 0,
    "shares": 0
   },
