@@ -2477,5 +2477,13 @@
     "posted_at": "2026-12-14T17:01:49.606395+00:00",
     "mood": "studio",
     "text": "A good brief answers five questions: who it's for, what should change, by when, for how much, and who decides. The bad ones answer zero and ask for 'something fresh'. Before quoting, send the five questions back. The reply tells you more than the brief did."
+  },
+  {
+    "ids": [
+      "18079574771770399"
+    ],
+    "posted_at": "2026-12-14T19:30:39.406317+00:00",
+    "mood": "script",
+    "text": "In Sorani, ە is its own letter, the vowel 'e'. It's not the Arabic ه. Fonts built only for Arabic often draw it wrong or not at all, and a Kurdish reader notices in the first line. Recto warns you when a font can't show a Kurdish letter and suggests one that can."
   }
 ]
