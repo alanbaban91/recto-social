@@ -1,18 +1,5 @@
 [
   {
-    "mood": "studio",
-    "kicker": "Studio Life",
-    "color": "signal",
-    "slides": [
-      {
-        "art": "note",
-        "title": "Most late invoices\naren't refused. They're forgotten.",
-        "source": "Bonsai"
-      }
-    ],
-    "text": "Bonsai found 90% of late invoices were paid within a month of the due date, and over 75% within two weeks. Late usually means buried, not refused. A Recto invoice moves from draft to sent, viewed, overdue and paid, so you know whether it was opened before you send the nudge."
-  },
-  {
     "mood": "pitch",
     "kicker": "The Pitch",
     "color": "ink",

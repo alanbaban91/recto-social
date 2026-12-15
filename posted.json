@@ -2517,5 +2517,23 @@
     "posted_at": "2026-12-15T12:31:29.988728+00:00",
     "mood": "product",
     "text": "Recto timeline blocks show phases and dates on the page, so 'when will it be done?' has an answer before anyone asks. The planning fallacy says your first guess is optimistic. Put the buffer inside the timeline, where it looks like planning, not an excuse."
+  },
+  {
+    "ids": [
+      "18099171902166722"
+    ],
+    "posted_at": "2026-12-15T15:00:48.028311+00:00",
+    "mood": "studio",
+    "kicker": "Studio Life",
+    "color": "signal",
+    "slides": [
+      {
+        "art": "note",
+        "title": "Most late invoices\naren't refused. They're forgotten.",
+        "source": "Bonsai"
+      }
+    ],
+    "text": "Bonsai found 90% of late invoices were paid within a month of the due date, and over 75% within two weeks. Late usually means buried, not refused. A Recto invoice moves from draft to sent, viewed, overdue and paid, so you know whether it was opened before you send the nudge.",
+    "ig_id": "18149250463517052"
   }
 ]
