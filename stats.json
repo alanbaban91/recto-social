@@ -1,9 +1,33 @@
 {
- "updated": "2026-12-16T08:49:37+00:00",
+ "updated": "2026-12-16T21:23:43+00:00",
  "errors": [
   "Threads insights: 403: Application does not have permission for this action"
  ],
  "threads": [
+  {
+   "id": "18103156211429270",
+   "at": "2026-12-16T19:30:31+0000",
+   "text": "Bilingual headlines rarely match in length. Kurdish might need more words than the English, or fewer. Don't force them into the same box. Let each language set its own line, and align them by meaning and weight, not by width.",
+   "link": "https://www.threads.com/@just.recto/post/DhBW8EEmSwd"
+  },
+  {
+   "id": "17868597741692014",
+   "at": "2026-12-16T17:00:33+0000",
+   "text": "Writers and designers quote the same project very differently. Writers count words. Designers count rounds. Clients count neither: they count how sure you sound. Whatever you count, write it down, and stop apologising for the number.",
+   "link": "https://www.threads.com/@just.recto/post/DhBFyOLidTu"
+  },
+  {
+   "id": "18114116624263737",
+   "at": "2026-12-16T12:30:41+0000",
+   "text": "Share a Recto link and it opens as a magazine spread, a page-turning book or plain slides. Same document, three ways to meet it. A rate card reads well as a single page. A case study reads well as a spread. A pitch reads well as slides. You choose.",
+   "link": "https://www.threads.com/@just.recto/post/DhAm5KtG6SW"
+  },
+  {
+   "id": "18199549366398540",
+   "at": "2026-12-16T10:00:31+0000",
+   "text": "A rate card with three tiers tends to sell the middle one. The cheapest feels risky, the top one feels like a stretch, the middle feels sensible. Itamar Simonson called it the compromise effect (1989). Design the middle tier as the one you want to sell.",
+   "link": "https://www.threads.com/@just.recto/post/DhAVtW5HF3y"
+  },
   {
    "id": "18132070282886524",
    "at": "2026-12-16T07:30:22+0000",
@@ -219,30 +243,6 @@
    "at": "2026-12-10T17:00:45+0000",
    "text": "Punctuation turns around in Kurdish and Arabic: the comma is ، the question mark is ؟ and quotation marks are often « ». Paste English punctuation into a right-to-left line and it sits on the wrong side. Small marks. Instant tell of a rushed layout.",
    "link": "https://www.threads.com/@just.recto/post/DgxpB_FFN85"
-  },
-  {
-   "id": "17910485493670716",
-   "at": "2026-12-10T12:30:30+0000",
-   "text": "Payoneer found freelancers who mix hourly and project-based pricing charge more on average than those who stick to one. Project fees for the parts you can scope. Hourly for the parts nobody can. Say which is which in the proposal.",
-   "link": "https://www.threads.com/@just.recto/post/DgxKHI5ETAJ"
-  },
-  {
-   "id": "18244326046318485",
-   "at": "2026-12-10T10:00:38+0000",
-   "text": "Hick's law, 1952: the more options, the longer the decision. Two or three honest packages beat a menu of twelve line items. Recto pricing tables multiply and total themselves, so each option carries its real total and nobody reaches for a calculator mid-read.",
-   "link": "https://www.threads.com/@just.recto/post/Dgw489lFkzY"
-  },
-  {
-   "id": "18173735293465865",
-   "at": "2026-12-10T07:30:30+0000",
-   "text": "Specific proof beats general proof. In a 2008 hotel study by Goldstein, Cialdini and Griskevicius, 'most guests reuse their towels' raised reuse from about 35% to 44%. 'Most guests who stayed in this room' reached 49%. A testimonial from a client like them beats a famous name they can't relate to.",
-   "link": "https://www.threads.com/@just.recto/post/DgwnxZ1Ft_l"
-  },
-  {
-   "id": "18106492208529582",
-   "at": "2026-12-10T05:00:39+0000",
-   "text": "Arabic-script typography justifies lines with kashida: the joining stroke between letters stretches, instead of the spaces between words growing. Kurdish or Arabic justified like English, with rivers of space, looks broken to a native reader. Stretch the joins, or don't justify at all.",
-   "link": "https://www.threads.com/@just.recto/post/DgwWnsLkRM-"
   }
  ],
  "instagram": [
