@@ -1,9 +1,39 @@
 {
- "updated": "2026-12-15T14:26:12+00:00",
+ "updated": "2026-12-16T08:49:37+00:00",
  "errors": [
   "Threads insights: 403: Application does not have permission for this action"
  ],
  "threads": [
+  {
+   "id": "18132070282886524",
+   "at": "2026-12-16T07:30:22+0000",
+   "text": "Margins aren't wasted space. They're where thumbs hold a printed page and where the eye rests on a screen. Narrow margins make a document feel crowded before a single word is read. When in doubt, give the text less width, not less air.",
+   "link": "https://www.threads.com/@just.recto/post/DhAEiNulhL6"
+  },
+  {
+   "id": "18479413942190218",
+   "at": "2026-12-16T05:00:33+0000",
+   "text": "Labor illusion, again: people trust results more when they see the effort. A one-line quote with a big number looks expensive. The same number under six clear phases looks like a plan. You didn't change the price. You showed the work.",
+   "link": "https://www.threads.com/@just.recto/post/Dg_zYRpEeYg"
+  },
+  {
+   "id": "18123069014003543",
+   "at": "2026-12-15T19:31:30+0000",
+   "text": "Open Page: Kurdistan's creative scene is small enough that everyone knows everyone. Studios, designers, writers here: who gave you your first real break, and what did they see in your work? Tag them if they're on Threads.",
+   "link": "https://www.threads.com/@just.recto/post/Dg-yQhZmrIX"
+  },
+  {
+   "id": "18127706966005946",
+   "at": "2026-12-15T17:00:32+0000",
+   "text": "The deposit conversation is easier when it isn't a conversation. Put the split on the page: 40% to start, 30% at the midpoint, 30% on delivery, or whatever's yours. Clients rarely argue with a payment schedule. They argue with an awkward email.",
+   "link": "https://www.threads.com/@just.recto/post/Dg-g-jLo3as"
+  },
+  {
+   "id": "18099171902166722",
+   "at": "2026-12-15T15:00:44+0000",
+   "text": "Bonsai found 90% of late invoices were paid within a month of the due date, and over 75% within two weeks. Late usually means buried, not refused. A Recto invoice moves from draft to sent, viewed, overdue and paid, so you know whether it was opened before you send the nudge.",
+   "link": "https://www.threads.com/@just.recto/post/Dg-TR5QDX2P"
+  },
   {
    "id": "17986513899135235",
    "at": "2026-12-15T12:31:27+0000",
@@ -213,39 +243,21 @@
    "at": "2026-12-10T05:00:39+0000",
    "text": "Arabic-script typography justifies lines with kashida: the joining stroke between letters stretches, instead of the spaces between words growing. Kurdish or Arabic justified like English, with rivers of space, looks broken to a native reader. Stretch the joins, or don't justify at all.",
    "link": "https://www.threads.com/@just.recto/post/DgwWnsLkRM-"
-  },
-  {
-   "id": "18124342033948368",
-   "at": "2026-12-09T19:30:32+0000",
-   "text": "In 1968 Robert Zajonc showed that people tend to like things more simply because they've seen them before. A client who has seen your work six times before the pitch walks into the meeting half-convinced. Post the work. Then post it again.",
-   "link": "https://www.threads.com/@just.recto/post/DgvVYNTm9OD"
-  },
-  {
-   "id": "17948539914370004",
-   "at": "2026-12-09T17:00:40+0000",
-   "text": "Open Page: in Aronson's 1966 study, a highly competent person who spilled coffee was rated more likeable than one who didn't. The pratfall effect. Have you ever won a client after admitting a mistake? Tell us how it went.",
-   "link": "https://www.threads.com/@just.recto/post/DgvEOiDlBY3"
-  },
-  {
-   "id": "18499682323107746",
-   "at": "2026-12-09T15:00:58+0000",
-   "text": "The meeting went well. Everyone was excited. Then the proposal took four days. Better Proposals found proposals sent within 24 hours were signed in about 6 days, and those sent three or four days later took almost 12. Excitement has a shelf life. Send while it's fresh.",
-   "link": "https://www.threads.com/@just.recto/post/Dgu2hsWFYLM"
-  },
-  {
-   "id": "17898649803621334",
-   "at": "2026-12-09T12:30:36+0000",
-   "text": "Upwork's Freelance Forward 2023: 20% of freelancers used generative AI tools several times a week, against 9% of other professionals. The tools change every year. What clients pay for hasn't: judgment, taste, and someone who read the whole brief.",
-   "link": "https://www.threads.com/@just.recto/post/DgulUOykdKS"
-  },
-  {
-   "id": "18112933348944271",
-   "at": "2026-12-09T10:00:49+0000",
-   "text": "Proposify found e-signed proposals closed 60% faster (2026). Every step between yes and signed is a chance for the deal to cool. In Recto the signature block and the payment schedule can sit on the page they just read, so the yes and the deposit happen in one place.",
-   "link": "https://www.threads.com/@just.recto/post/DguULN0FUSR"
   }
  ],
  "instagram": [
+  {
+   "id": "18149250463517052",
+   "at": "2026-12-15T15:00:38+0000",
+   "text": "Bonsai found 90% of late invoices were paid within a month of the due date, and over 75% within two weeks. Late usually means buried, not refused. A Recto invoice moves from draft to sent, viewed, overdue and paid, so you know whether it was opened before you send the nudge.",
+   "link": "https://www.instagram.com/p/Dg-TQkzG9XD/",
+   "likes": 0,
+   "replies": 0,
+   "views": 10,
+   "reach": 4,
+   "saved": 0,
+   "shares": 0
+  },
   {
    "id": "17888086419652154",
    "at": "2026-12-13T15:00:45+0000",
@@ -253,8 +265,8 @@
    "link": "https://www.instagram.com/p/Dg5JrnWFM9B/",
    "likes": 0,
    "replies": 0,
-   "views": 8,
-   "reach": 3,
+   "views": 9,
+   "reach": 4,
    "saved": 0,
    "shares": 0
   },
@@ -265,8 +277,8 @@
    "link": "https://www.instagram.com/p/Dg0AF4FoM-r/",
    "likes": 1,
    "replies": 0,
-   "views": 12,
-   "reach": 5,
+   "views": 14,
+   "reach": 6,
    "saved": 0,
    "shares": 0
   },
@@ -713,18 +725,6 @@
    "reach": 543,
    "saved": 0,
    "shares": 2
-  },
-  {
-   "id": "18143444077595422",
-   "at": "2026-10-06T12:08:09+0000",
-   "text": "your client's work is confidential. it should stay that way!\n\njust recto is end-to-end encrypted.\nyour proposals, decks and contracts are encrypted before they leave your screen. on our side, they're only unreadable binary. we never see your files. no one does, except you and the client you send them to.\n\nbuilt for studios and agencies that take confidentiality seriously.\n\ntry it free for 7 days. no card needed.\nlink in bio → justrecto.com\n\njust recto. just the work.\n\n#justrecto #designstudio #creativeagency #branding #proposaldesign #pitchdeck #designbusiness #privacy",
-   "link": "https://www.instagram.com/reel/DeJv2SUt274/",
-   "likes": 7,
-   "replies": 0,
-   "views": 255,
-   "reach": 169,
-   "saved": 0,
-   "shares": 1
   }
  ]
 }
