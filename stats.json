@@ -1,9 +1,27 @@
 {
- "updated": "2026-12-17T13:46:55+00:00",
+ "updated": "2026-12-17T22:29:29+00:00",
  "errors": [
   "Threads insights: 403: Application does not have permission for this action"
  ],
  "threads": [
+  {
+   "id": "18162554287448534",
+   "at": "2026-12-17T19:30:48+0000",
+   "text": "Open Page: Arabic and Kurdish are both official languages of Iraq, yet so much design work here is English-only. Designers: when did you last set a proposal in Kurdish? What made you choose, or not?",
+   "link": "https://www.threads.com/@just.recto/post/DhD7w-SmcVh"
+  },
+  {
+   "id": "18201136897396195",
+   "at": "2026-12-17T17:00:32+0000",
+   "text": "Loss aversion works on freelancers too. We keep the bad client because losing the income feels worse than the stress feels good to drop. Run the numbers once: hours, revisions, late invoices. Sometimes the bravest business decision is a polite goodbye.",
+   "link": "https://www.threads.com/@just.recto/post/DhDqkaTlCT0"
+  },
+  {
+   "id": "18044009969852578",
+   "at": "2026-12-17T15:00:55+0000",
+   "text": "An unsigned proposal reads like a draft. A signed one reads like an offer. In Proposify's data, proposals the sender signed before sending had a 65% higher close rate and closed 25% faster. Put your name on it first. A Recto document ends with a signature block for exactly that.",
+   "link": "https://www.threads.com/@just.recto/post/DhDc4VdlBSN"
+  },
   {
    "id": "18119038325595694",
    "at": "2026-12-17T12:30:34+0000",
@@ -225,27 +243,21 @@
    "at": "2026-12-11T17:00:38+0000",
    "text": "Open Page: DocSend found investors spent just under three minutes on a pitch deck (2022, 320 decks). Presenters and studios: if you could keep only one slide from your last deck, which would it be? Tell us what's on it.",
    "link": "https://www.threads.com/@just.recto/post/Dg0Nz4JlOT0"
-  },
-  {
-   "id": "18136298788701439",
-   "at": "2026-12-11T15:00:59+0000",
-   "text": "Clients in ANA and 4A's research named cost and price as the top factor in choosing an agency (62%), well ahead of creative execution (45%), the big idea (36%) and reputation (35%). The work gets you shortlisted. A clear, confident price page gets you picked.",
-   "link": "https://www.threads.com/@just.recto/post/Dg0AHaVIDDk"
-  },
-  {
-   "id": "18138689504504650",
-   "at": "2026-12-11T12:31:33+0000",
-   "text": "In ANA and 4A's research, 34% of marketers said agency reviews disrupted their daily work, and 28% saw campaign launches delayed (2023). Pitching costs the client too. Remember that when the brief lands at 6pm on a Thursday, and answer like a partner, not a supplier.",
-   "link": "https://www.threads.com/@just.recto/post/DgzvBPBlj1V"
-  },
-  {
-   "id": "18658068520011808",
-   "at": "2026-12-11T10:00:38+0000",
-   "text": "Buell and Norton (2011) found people valued a service more when they could see the work behind it, even when it made them wait. They called it the labor illusion. A Recto scope block lays out every phase and deliverable, so the client sees the work before they see the price.",
-   "link": "https://www.threads.com/@just.recto/post/DgzdvyjFhoh"
   }
  ],
  "instagram": [
+  {
+   "id": "18126896921320699",
+   "at": "2026-12-17T15:00:44+0000",
+   "text": "An unsigned proposal reads like a draft. A signed one reads like an offer. In Proposify's data, proposals the sender signed before sending had a 65% higher close rate and closed 25% faster. Put your name on it first. A Recto document ends with a signature block for exactly that.",
+   "link": "https://www.instagram.com/p/DhDc3AqlKlA/",
+   "likes": 1,
+   "replies": 0,
+   "views": 12,
+   "reach": 4,
+   "saved": 0,
+   "shares": 0
+  },
   {
    "id": "18149250463517052",
    "at": "2026-12-15T15:00:38+0000",
@@ -713,18 +725,6 @@
    "reach": 198,
    "saved": 1,
    "shares": 1
-  },
-  {
-   "id": "18093780884175069",
-   "at": "2026-10-16T10:35:23+0000",
-   "text": "We built Just Recto to end that. You design the whole proposal in one place, then send it as a link your client opens on any screen. Decks, contracts, case studies and invoices work the same way.\n\nTry it free for 7 days at justrecto.com\n\nJust Recto. Just the work.",
-   "link": "https://www.instagram.com/reel/DejVGHlxmVl/",
-   "likes": 6,
-   "replies": 0,
-   "views": 663,
-   "reach": 543,
-   "saved": 0,
-   "shares": 2
   }
  ]
 }
