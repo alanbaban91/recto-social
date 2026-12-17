@@ -2631,5 +2631,23 @@
     "posted_at": "2026-12-17T12:30:37.275057+00:00",
     "mood": "product",
     "text": "The identity you spent three weeks on deserves better than a screenshot. Paste straight from Illustrator onto a Recto page, and it goes into the proposal exactly as you made it. The work should look as good in the pitch as it did on your screen."
+  },
+  {
+    "ids": [
+      "18044009969852578"
+    ],
+    "posted_at": "2026-12-17T15:00:58.356762+00:00",
+    "mood": "pitch",
+    "kicker": "The Pitch",
+    "color": "ink",
+    "slides": [
+      {
+        "art": "signature",
+        "title": "Sign it\nbefore they do.",
+        "source": "Proposify, 2026"
+      }
+    ],
+    "text": "An unsigned proposal reads like a draft. A signed one reads like an offer. In Proposify's data, proposals the sender signed before sending had a 65% higher close rate and closed 25% faster. Put your name on it first. A Recto document ends with a signature block for exactly that.",
+    "ig_id": "18126896921320699"
   }
 ]

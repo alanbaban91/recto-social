@@ -1,18 +1,5 @@
 [
   {
-    "mood": "pitch",
-    "kicker": "The Pitch",
-    "color": "ink",
-    "slides": [
-      {
-        "art": "signature",
-        "title": "Sign it\nbefore they do.",
-        "source": "Proposify, 2026"
-      }
-    ],
-    "text": "An unsigned proposal reads like a draft. A signed one reads like an offer. In Proposify's data, proposals the sender signed before sending had a 65% higher close rate and closed 25% faster. Put your name on it first. A Recto document ends with a signature block for exactly that."
-  },
-  {
     "mood": "page",
     "kicker": "The Page",
     "color": "stock",
