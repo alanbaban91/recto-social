@@ -2705,5 +2705,13 @@
     "posted_at": "2026-12-18T17:01:55.307461+00:00",
     "mood": "studio",
     "text": "Studios that win steady work tend to say the same thing about it: the clients came from other clients. Word of mouth isn't magic. It's a good project, a clean handover and a reason for the client to mention you. Make the last page of every project as good as the first."
+  },
+  {
+    "ids": [
+      "18355752367283202"
+    ],
+    "posted_at": "2026-12-18T19:30:45.897643+00:00",
+    "mood": "script",
+    "text": "Right-to-left isn't only for words. Arrows, progress bars and 'next' buttons flip direction in a Kurdish or Arabic layout, because 'forward' points left. A mirrored layout with a left-to-right arrow in it reads like a typo."
   }
 ]
