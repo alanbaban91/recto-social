@@ -1,9 +1,27 @@
 {
- "updated": "2026-12-18T05:54:49+00:00",
+ "updated": "2026-12-18T13:23:21+00:00",
  "errors": [
   "Threads insights: 403: Application does not have permission for this action"
  ],
  "threads": [
+  {
+   "id": "17882662788567953",
+   "at": "2026-12-18T12:30:33+0000",
+   "text": "Your proposal has the price on page eight. Recto shows you if the client reached page eight, and how long they stayed. If everyone stops at page five, the problem isn't the price. It's page five.",
+   "link": "https://www.threads.com/@just.recto/post/DhFwd3dkTMo"
+  },
+  {
+   "id": "18130246879924788",
+   "at": "2026-12-18T10:00:39+0000",
+   "text": "A follow-up should add something. A new idea, a relevant example, a date that's getting close. 'Just checking in' adds nothing and asks for a reply. The best second email gives the client a reason to open the proposal again.",
+   "link": "https://www.threads.com/@just.recto/post/DhFfULZlmKe"
+  },
+  {
+   "id": "18138129904750785",
+   "at": "2026-12-18T07:30:32+0000",
+   "text": "Every page should answer one question. Page one: what's the problem? Page two: what will you do? Somewhere: how much, by when, and who signs. If a page answers no question, it's decoration. If it answers three, it's three pages.",
+   "link": "https://www.threads.com/@just.recto/post/DhFOIQgEUQ3"
+  },
   {
    "id": "18193350277365332",
    "at": "2026-12-18T05:00:48+0000",
@@ -225,24 +243,6 @@
    "at": "2026-12-12T10:00:39+0000",
    "text": "Iraq's 2005 constitution names Arabic and Kurdish as the country's two official languages. A studio in Erbil or Sulaymaniyah often needs both on one page. Recto has 60+ commercial fonts including Arabic and Kurdish faces, and any text box can run right-to-left.",
    "link": "https://www.threads.com/@just.recto/post/Dg2CiyJm1x-"
-  },
-  {
-   "id": "18123390487777543",
-   "at": "2026-12-12T07:30:32+0000",
-   "text": "What clients hope a new agency will bring, in ANA and 4A's research: better sales (46%), better brand perception (45%), a new strategic direction (44%), cost savings (40%). Pick the one you'll actually move. Say how you'll measure it. Put the number on page one.",
-   "link": "https://www.threads.com/@just.recto/post/Dg1xXP2kVjY"
-  },
-  {
-   "id": "17901148797613197",
-   "at": "2026-12-12T05:00:39+0000",
-   "text": "Arabic-script letters reach further above and below the line than Latin ones. Set Kurdish with English line spacing and the dots and tails start to collide. Open the leading until every line has its own air, even if the English beside it looks a little loose.",
-   "link": "https://www.threads.com/@just.recto/post/Dg1gNknjds7"
-  },
-  {
-   "id": "18401046901161386",
-   "at": "2026-12-11T19:30:28+0000",
-   "text": "The IKEA effect: Norton, Mochon and Ariely found people valued things they built themselves more than identical ready-made ones (2012). Give the client one real decision inside the proposal. People defend what they helped make.",
-   "link": "https://www.threads.com/@just.recto/post/Dg0e9z0CWlW"
   }
  ],
  "instagram": [
@@ -253,8 +253,8 @@
    "link": "https://www.instagram.com/p/DhDc3AqlKlA/",
    "likes": 1,
    "replies": 0,
-   "views": 12,
-   "reach": 4,
+   "views": 13,
+   "reach": 5,
    "saved": 0,
    "shares": 0
   },
