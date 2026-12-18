@@ -1,9 +1,5 @@
 [
   {
-    "mood": "page",
-    "text": "Every page should answer one question. Page one: what's the problem? Page two: what will you do? Somewhere: how much, by when, and who signs. If a page answers no question, it's decoration. If it answers three, it's three pages."
-  },
-  {
     "mood": "pitch",
     "text": "A follow-up should add something. A new idea, a relevant example, a date that's getting close. 'Just checking in' adds nothing and asks for a reply. The best second email gives the client a reason to open the proposal again."
   },
