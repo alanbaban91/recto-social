@@ -2681,5 +2681,13 @@
     "posted_at": "2026-12-18T07:30:34.848529+00:00",
     "mood": "page",
     "text": "Every page should answer one question. Page one: what's the problem? Page two: what will you do? Somewhere: how much, by when, and who signs. If a page answers no question, it's decoration. If it answers three, it's three pages."
+  },
+  {
+    "ids": [
+      "18130246879924788"
+    ],
+    "posted_at": "2026-12-18T10:00:42.501371+00:00",
+    "mood": "pitch",
+    "text": "A follow-up should add something. A new idea, a relevant example, a date that's getting close. 'Just checking in' adds nothing and asks for a reply. The best second email gives the client a reason to open the proposal again."
   }
 ]
