@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-18T13:23:21+00:00",
+ "updated": "2026-12-18T22:26:41+00:00",
  "errors": [
   "Threads insights: 403: Application does not have permission for this action"
  ],
  "threads": [
+  {
+   "id": "18355752367283202",
+   "at": "2026-12-18T19:30:41+0000",
+   "text": "Right-to-left isn't only for words. Arrows, progress bars and 'next' buttons flip direction in a Kurdish or Arabic layout, because 'forward' points left. A mirrored layout with a left-to-right arrow in it reads like a typo.",
+   "link": "https://www.threads.com/@just.recto/post/DhGgjEWD3tk"
+  },
+  {
+   "id": "17959703046292531",
+   "at": "2026-12-18T17:01:52+0000",
+   "text": "Studios that win steady work tend to say the same thing about it: the clients came from other clients. Word of mouth isn't magic. It's a good project, a clean handover and a reason for the client to mention you. Make the last page of every project as good as the first.",
+   "link": "https://www.threads.com/@just.recto/post/DhGPhLhkQ0Y"
+  },
   {
    "id": "17882662788567953",
    "at": "2026-12-18T12:30:33+0000",
@@ -231,18 +243,6 @@
    "at": "2026-12-12T17:00:42+0000",
    "text": "In 1932 Celadet Bedirxan launched Hawar in Damascus, and with it the Latin alphabet Kurmanji still uses. Sorani kept the Arabic-based script and shaped it to fit Kurdish sounds. Two alphabets, one people. Kurdish designers have been doing bilingual layouts for nearly a century.",
    "link": "https://www.threads.com/@just.recto/post/Dg2ynacFfoR"
-  },
-  {
-   "id": "18135672782493228",
-   "at": "2026-12-12T12:30:37+0000",
-   "text": "The planning fallacy has a twin. Buehler and colleagues found outside observers tend to predict other people's deadlines too pessimistically. So when a client says it'll take forever and you say two days, you're both off. The honest number sits between your hope and their fear.",
-   "link": "https://www.threads.com/@just.recto/post/Dg2TtONGyLD"
-  },
-  {
-   "id": "18344335237277526",
-   "at": "2026-12-12T10:00:39+0000",
-   "text": "Iraq's 2005 constitution names Arabic and Kurdish as the country's two official languages. A studio in Erbil or Sulaymaniyah often needs both on one page. Recto has 60+ commercial fonts including Arabic and Kurdish faces, and any text box can run right-to-left.",
-   "link": "https://www.threads.com/@just.recto/post/Dg2CiyJm1x-"
   }
  ],
  "instagram": [
