@@ -1,9 +1,27 @@
 {
- "updated": "2026-12-19T12:46:17+00:00",
+ "updated": "2026-12-19T21:41:11+00:00",
  "errors": [
   "Threads insights: 403: Application does not have permission for this action"
  ],
  "threads": [
+  {
+   "id": "18120085676521604",
+   "at": "2026-12-19T19:30:32+0000",
+   "text": "Open Page: what's the best question a client ever asked you in a pitch meeting? The one that showed they understood what you do. Share it, and tell us how you answered.",
+   "link": "https://www.threads.com/@just.recto/post/DhJFU1yIyNN"
+  },
+  {
+   "id": "18122814686152153",
+   "at": "2026-12-19T17:00:33+0000",
+   "text": "Two invoices, same amount, same client. One says 'Due on receipt'. The other has a date, the bank details, a clear line for each deliverable and your signature. Guess which one gets paid first. The paperwork is part of the work.",
+   "link": "https://www.threads.com/@just.recto/post/DhI0KdmFLq8"
+  },
+  {
+   "id": "18096168245233531",
+   "at": "2026-12-19T15:00:54+0000",
+   "text": "Two different studies, the same number. Better Proposals found its best-converting proposals averaged 7 sections, and Proposify's 2026 data says the same about winning proposals. Which seven is your call. This is ours: problem, approach, scope, timeline, proof, price, next step.",
+   "link": "https://www.threads.com/@just.recto/post/DhImd5jEds2"
+  },
   {
    "id": "18126487900979639",
    "at": "2026-12-19T12:30:32+0000",
@@ -225,27 +243,21 @@
    "at": "2026-12-13T17:00:36+0000",
    "text": "Open Page: research suggests losing feels about twice as strong as winning. Do you ever write down what the client loses by waiting, or does that feel like a sales trick? Where's your line? Tell us.",
    "link": "https://www.threads.com/@just.recto/post/Dg5XZbZlOkF"
-  },
-  {
-   "id": "18170382310494767",
-   "at": "2026-12-13T15:00:57+0000",
-   "text": "If it has happened to you, you're in the majority. Freelancers Union surveyed 5,358 freelancers: 71% had trouble getting paid at some point in their career. It isn't a sign you're bad at business. It's a sign the paperwork has to do more of the work: deposits, due dates, terms in writing.",
-   "link": "https://www.threads.com/@just.recto/post/Dg5Js_ZFEjr"
-  },
-  {
-   "id": "18663758443010222",
-   "at": "2026-12-13T12:30:31+0000",
-   "text": "Payoneer's 2015 survey: almost half of freelancers charged under $10 an hour, and 18% charged more than $30. The distance between those two groups is rarely talent. It's positioning, paperwork, and the nerve to write the number down.",
-   "link": "https://www.threads.com/@just.recto/post/Dg44fUAFsos"
-  },
-  {
-   "id": "17931850710438838",
-   "at": "2026-12-13T10:00:34+0000",
-   "text": "'Can you send it as a Word file?' usually means 'I need to say something about paragraph four.' In Recto, clients pin a comment to the exact spot on the page without making an account. They get to point. You get to stop decoding.",
-   "link": "https://www.threads.com/@just.recto/post/Dg4nVAKFkPm"
   }
  ],
  "instagram": [
+  {
+   "id": "18102353372111851",
+   "at": "2026-12-19T15:00:40+0000",
+   "text": "Two different studies, the same number. Better Proposals found its best-converting proposals averaged 7 sections, and Proposify's 2026 data says the same about winning proposals. Which seven is your call. This is ours: problem, approach, scope, timeline, proof, price, next step.",
+   "link": "https://www.instagram.com/p/DhImcuAkQeF/",
+   "likes": 0,
+   "replies": 0,
+   "views": 13,
+   "reach": 3,
+   "saved": 0,
+   "shares": 0
+  },
   {
    "id": "18126896921320699",
    "at": "2026-12-17T15:00:44+0000",
@@ -713,18 +725,6 @@
    "reach": 6,
    "saved": 0,
    "shares": 0
-  },
-  {
-   "id": "17938432983128132",
-   "at": "2026-10-25T15:07:55+0000",
-   "text": "your identity, in one button!\nthe old way: hours pushing boxes around a layout tool until your portfolio looks like everyone else’s.\n\nfolio asks you a few questions, takes your work, and builds an animated portfolio page in your brand. if one look isn’t you, try another. it’s made on your device and downloads as one file, ready to send to a client.\n\nfolio is new in recto studio. link in bio.\n\n#justrecto #portfólio",
-   "link": "https://www.instagram.com/reel/De6_hhVM6l_/",
-   "likes": 3,
-   "replies": 0,
-   "views": 230,
-   "reach": 198,
-   "saved": 1,
-   "shares": 1
   }
  ]
 }
