@@ -1,18 +1,5 @@
 [
   {
-    "mood": "page",
-    "kicker": "The Page",
-    "color": "stock",
-    "slides": [
-      {
-        "art": "list",
-        "title": "Seven sections.\nNo more.",
-        "source": "Better Proposals, 2020; Proposify, 2026"
-      }
-    ],
-    "text": "Two different studies, the same number. Better Proposals found its best-converting proposals averaged 7 sections, and Proposify's 2026 data says the same about winning proposals. Which seven is your call. This is ours: problem, approach, scope, timeline, proof, price, next step."
-  },
-  {
     "mood": "pitch",
     "kicker": "The Pitch",
     "color": "signal",

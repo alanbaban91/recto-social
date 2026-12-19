@@ -2745,5 +2745,23 @@
     "posted_at": "2026-12-19T12:30:34.799796+00:00",
     "mood": "product",
     "text": "When you send a client their budget, their strategy and their launch dates, that's not your content to leak. Recto documents are end-to-end encrypted and private until you publish a link."
+  },
+  {
+    "ids": [
+      "18096168245233531"
+    ],
+    "posted_at": "2026-12-19T15:00:58.321906+00:00",
+    "mood": "page",
+    "kicker": "The Page",
+    "color": "stock",
+    "slides": [
+      {
+        "art": "list",
+        "title": "Seven sections.\nNo more.",
+        "source": "Better Proposals, 2020; Proposify, 2026"
+      }
+    ],
+    "text": "Two different studies, the same number. Better Proposals found its best-converting proposals averaged 7 sections, and Proposify's 2026 data says the same about winning proposals. Which seven is your call. This is ours: problem, approach, scope, timeline, proof, price, next step.",
+    "ig_id": "18102353372111851"
   }
 ]
