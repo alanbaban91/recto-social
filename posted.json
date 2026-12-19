@@ -2713,5 +2713,13 @@
     "posted_at": "2026-12-18T19:30:45.897643+00:00",
     "mood": "script",
     "text": "Right-to-left isn't only for words. Arrows, progress bars and 'next' buttons flip direction in a Kurdish or Arabic layout, because 'forward' points left. A mirrored layout with a left-to-right arrow in it reads like a typo."
+  },
+  {
+    "ids": [
+      "18082382837756319"
+    ],
+    "posted_at": "2026-12-19T05:00:38.862778+00:00",
+    "mood": "late",
+    "text": "The mere exposure effect works quietly. A client who's seen your name in their feed for six months doesn't remember the posts. They just feel like they know you. That's what consistency buys: not likes, familiarity."
   }
 ]
