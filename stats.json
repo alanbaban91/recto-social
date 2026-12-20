@@ -1,9 +1,15 @@
 {
- "updated": "2026-12-19T21:41:11+00:00",
+ "updated": "2026-12-20T05:39:43+00:00",
  "errors": [
   "Threads insights: 403: Application does not have permission for this action"
  ],
  "threads": [
+  {
+   "id": "18057978656598453",
+   "at": "2026-12-20T05:00:29+0000",
+   "text": "The planning fallacy, the IKEA effect, loss aversion, reciprocity: none of it is a trick. It's just how people read a page. A good proposal doesn't manipulate any of it. It respects it.",
+   "link": "https://www.threads.com/@just.recto/post/DhKGj10jeq-"
+  },
   {
    "id": "18120085676521604",
    "at": "2026-12-19T19:30:32+0000",
@@ -237,12 +243,6 @@
    "at": "2026-12-13T19:30:37+0000",
    "text": "Hofstadter's law: it always takes longer than you expect, even when you take Hofstadter's law into account. Douglas Hofstadter wrote it in 1979, half as a joke. Every studio calendar proves it at least twice a year.",
    "link": "https://www.threads.com/@just.recto/post/Dg5okRpIAeZ"
-  },
-  {
-   "id": "17923011384468071",
-   "at": "2026-12-13T17:00:36+0000",
-   "text": "Open Page: research suggests losing feels about twice as strong as winning. Do you ever write down what the client loses by waiting, or does that feel like a sales trick? Where's your line? Tell us.",
-   "link": "https://www.threads.com/@just.recto/post/Dg5XZbZlOkF"
   }
  ],
  "instagram": [
@@ -253,8 +253,8 @@
    "link": "https://www.instagram.com/p/DhImcuAkQeF/",
    "likes": 0,
    "replies": 0,
-   "views": 13,
-   "reach": 3,
+   "views": 15,
+   "reach": 4,
    "saved": 0,
    "shares": 0
   },
