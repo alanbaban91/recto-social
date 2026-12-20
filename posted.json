@@ -2787,5 +2787,13 @@
     "posted_at": "2026-12-20T05:00:32.084029+00:00",
     "mood": "late",
     "text": "The planning fallacy, the IKEA effect, loss aversion, reciprocity: none of it is a trick. It's just how people read a page. A good proposal doesn't manipulate any of it. It respects it."
+  },
+  {
+    "ids": [
+      "18137270902706388"
+    ],
+    "posted_at": "2026-12-20T07:30:32.753753+00:00",
+    "mood": "page",
+    "text": "Hierarchy on a Kurdish page works the same as in English, but the eye starts top right. Put the most important element where the reader starts: top right for Kurdish and Arabic, top left for English. In a bilingual document, both corners matter."
   }
 ]
