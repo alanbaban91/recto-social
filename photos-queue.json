@@ -1,19 +1,5 @@
 [
   {
-    "mood": "pitch",
-    "kicker": "The Pitch",
-    "color": "signal",
-    "slides": [
-      {
-        "art": "glasses",
-        "title": "Winners get read\ntwelve times.",
-        "source": "Proposify, 2026",
-        "sub": "Winning proposals were opened 12 times on average.\nLosing ones, 8."
-      }
-    ],
-    "text": "Nobody reads a proposal twelve times for fun. They read it, forward it, defend it in a meeting and read it again before signing. Proposify found winning proposals were viewed 12 times on average, losing ones 8. Every one of those views is someone deciding. Make page one easy to defend."
-  },
-  {
     "mood": "page",
     "kicker": "The Page",
     "color": "stock",

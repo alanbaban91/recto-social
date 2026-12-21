@@ -2835,5 +2835,24 @@
     "posted_at": "2026-12-21T05:00:40.965303+00:00",
     "mood": "late",
     "text": "Make the document you'd want to receive at 11pm, tired, on your phone. Short paragraphs. One clear number. A next step you can say yes to. Most proposals are read exactly like that."
+  },
+  {
+    "ids": [
+      "17982672885160327"
+    ],
+    "posted_at": "2026-12-21T15:01:02.669335+00:00",
+    "mood": "pitch",
+    "kicker": "The Pitch",
+    "color": "signal",
+    "slides": [
+      {
+        "art": "glasses",
+        "title": "Winners get read\ntwelve times.",
+        "source": "Proposify, 2026",
+        "sub": "Winning proposals were opened 12 times on average.\nLosing ones, 8."
+      }
+    ],
+    "text": "Nobody reads a proposal twelve times for fun. They read it, forward it, defend it in a meeting and read it again before signing. Proposify found winning proposals were viewed 12 times on average, losing ones 8. Every one of those views is someone deciding. Make page one easy to defend.",
+    "ig_id": "17975328108208509"
   }
 ]
