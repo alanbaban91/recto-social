@@ -1,9 +1,15 @@
 {
- "updated": "2026-12-21T06:19:49+00:00",
+ "updated": "2026-12-21T16:14:25+00:00",
  "errors": [
   "Threads insights: 403: Application does not have permission for this action"
  ],
  "threads": [
+  {
+   "id": "17982672885160327",
+   "at": "2026-12-21T15:00:59+0000",
+   "text": "Nobody reads a proposal twelve times for fun. They read it, forward it, defend it in a meeting and read it again before signing. Proposify found winning proposals were viewed 12 times on average, losing ones 8. Every one of those views is someone deciding. Make page one easy to defend.",
+   "link": "https://www.threads.com/@just.recto/post/DhNwEV5Fc4u"
+  },
   {
    "id": "18142577647636795",
    "at": "2026-12-21T05:00:38+0000",
@@ -237,15 +243,21 @@
    "at": "2026-12-15T07:30:31+0000",
    "text": "A contents page with page numbers lets a busy reader jump to the price and back. Proposify found winning proposals averaged 7 sections (2026). Seven sections need a map. Give them one, even on a ten-page document.",
    "link": "https://www.threads.com/@just.recto/post/Dg9fvzqEZj8"
-  },
-  {
-   "id": "18032225363864940",
-   "at": "2026-12-15T05:00:45+0000",
-   "text": "Proposify found more than one stakeholder viewing a proposal came with a 20% higher close rate (2026). The second reader is usually the one with the budget. They never sat in your meeting. Page one should explain the project to someone who wasn't there.",
-   "link": "https://www.threads.com/@just.recto/post/Dg9Om67lTPR"
   }
  ],
  "instagram": [
+  {
+   "id": "17975328108208509",
+   "at": "2026-12-21T15:00:48+0000",
+   "text": "Nobody reads a proposal twelve times for fun. They read it, forward it, defend it in a meeting and read it again before signing. Proposify found winning proposals were viewed 12 times on average, losing ones 8. Every one of those views is someone deciding. Make page one easy to defend.",
+   "link": "https://www.instagram.com/p/DhNwC4olVg-/",
+   "likes": 0,
+   "replies": 0,
+   "views": 6,
+   "reach": 4,
+   "saved": 0,
+   "shares": 0
+  },
   {
    "id": "18102353372111851",
    "at": "2026-12-19T15:00:40+0000",
@@ -711,18 +723,6 @@
    "replies": 0,
    "views": 25,
    "reach": 8,
-   "saved": 0,
-   "shares": 0
-  },
-  {
-   "id": "18419110000153035",
-   "at": "2026-10-26T08:00:51+0000",
-   "text": "In printing, the recto is the right-hand page, the one your eye lands on first. We named Recto after it, because the documents you send clients deserve that first look. Proposals, pitch decks, case studies, rate cards and invoices, designed on real pages. justrecto.com",
-   "link": "https://www.instagram.com/p/De8zeMLnOS8/",
-   "likes": 0,
-   "replies": 0,
-   "views": 13,
-   "reach": 6,
    "saved": 0,
    "shares": 0
   }
