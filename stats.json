@@ -1,9 +1,15 @@
 {
- "updated": "2026-12-20T21:55:31+00:00",
+ "updated": "2026-12-21T06:19:49+00:00",
  "errors": [
   "Threads insights: 403: Application does not have permission for this action"
  ],
  "threads": [
+  {
+   "id": "18142577647636795",
+   "at": "2026-12-21T05:00:38+0000",
+   "text": "Make the document you'd want to receive at 11pm, tired, on your phone. Short paragraphs. One clear number. A next step you can say yes to. Most proposals are read exactly like that.",
+   "link": "https://www.threads.com/@just.recto/post/DhMrXW0lldp"
+  },
   {
    "id": "18104563910081424",
    "at": "2026-12-20T19:30:35+0000",
@@ -237,12 +243,6 @@
    "at": "2026-12-15T05:00:45+0000",
    "text": "Proposify found more than one stakeholder viewing a proposal came with a 20% higher close rate (2026). The second reader is usually the one with the budget. They never sat in your meeting. Page one should explain the project to someone who wasn't there.",
    "link": "https://www.threads.com/@just.recto/post/Dg9Om67lTPR"
-  },
-  {
-   "id": "18079574771770399",
-   "at": "2026-12-14T19:30:36+0000",
-   "text": "In Sorani, ە is its own letter, the vowel 'e'. It's not the Arabic ه. Fonts built only for Arabic often draw it wrong or not at all, and a Kurdish reader notices in the first line. Recto warns you when a font can't show a Kurdish letter and suggests one that can.",
-   "link": "https://www.threads.com/@just.recto/post/Dg8NW8rn5mQ"
   }
  ],
  "instagram": [
