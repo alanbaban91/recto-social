@@ -1,19 +1,5 @@
 [
   {
-    "mood": "page",
-    "kicker": "The Page",
-    "color": "stock",
-    "slides": [
-      {
-        "art": "speech",
-        "title": "Your words\nstill matter.",
-        "source": "Mehrabian, 1967",
-        "sub": "Albert Mehrabian's 1967 experiments tested single words carrying\nfeelings. He has said they don't apply to everyday communication."
-      }
-    ],
-    "text": "You've seen the slide: 7% words, 38% voice, 55% body language. It comes from Albert Mehrabian's 1967 experiments on single words carrying feelings, and Mehrabian has said it doesn't apply to everyday communication. Presenters, your words matter. Write them like they do."
-  },
-  {
     "mood": "studio",
     "kicker": "Studio Life",
     "color": "stock",
