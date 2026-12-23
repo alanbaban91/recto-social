@@ -1,9 +1,15 @@
 {
- "updated": "2026-12-23T14:21:49+00:00",
+ "updated": "2026-12-23T23:30:51+00:00",
  "errors": [
   "Threads insights: 403: Application does not have permission for this action"
  ],
  "threads": [
+  {
+   "id": "18043928039905391",
+   "at": "2026-12-23T15:01:04+0000",
+   "text": "You've seen the slide: 7% words, 38% voice, 55% body language. It comes from Albert Mehrabian's 1967 experiments on single words carrying feelings, and Mehrabian has said it doesn't apply to everyday communication. Presenters, your words matter. Write them like they do.",
+   "link": "https://www.threads.com/@just.recto/post/DhS5qrzlgAB"
+  },
   {
    "id": "17982672885160327",
    "at": "2026-12-21T15:00:59+0000",
@@ -237,15 +243,21 @@
    "at": "2026-12-15T10:00:33+0000",
    "text": "DocSend's 2015 study found investors spent the most time on the financials, the team and the competition slides. Clients read proposals the same way: who's doing it and what it costs. Make the people page and the price page the best-designed pages in the document.",
    "link": "https://www.threads.com/@just.recto/post/Dg9w6m6Fqvp"
-  },
-  {
-   "id": "18042053507849935",
-   "at": "2026-12-15T07:30:31+0000",
-   "text": "A contents page with page numbers lets a busy reader jump to the price and back. Proposify found winning proposals averaged 7 sections (2026). Seven sections need a map. Give them one, even on a ten-page document.",
-   "link": "https://www.threads.com/@just.recto/post/Dg9fvzqEZj8"
   }
  ],
  "instagram": [
+  {
+   "id": "18354130750286776",
+   "at": "2026-12-23T15:00:52+0000",
+   "text": "You've seen the slide: 7% words, 38% voice, 55% body language. It comes from Albert Mehrabian's 1967 experiments on single words carrying feelings, and Mehrabian has said it doesn't apply to everyday communication. Presenters, your words matter. Write them like they do.",
+   "link": "https://www.instagram.com/p/DhS5pKllmU8/",
+   "likes": 1,
+   "replies": 0,
+   "views": 8,
+   "reach": 4,
+   "saved": 0,
+   "shares": 0
+  },
   {
    "id": "17975328108208509",
    "at": "2026-12-21T15:00:48+0000",
@@ -457,7 +469,7 @@
    "link": "https://www.instagram.com/p/Df4TtkDkUzR/",
    "likes": 0,
    "replies": 0,
-   "views": 28,
+   "views": 29,
    "reach": 12,
    "saved": 0,
    "shares": 0
@@ -469,7 +481,7 @@
    "link": "https://www.instagram.com/p/Df2NDrhEXAI/",
    "likes": 0,
    "replies": 0,
-   "views": 26,
+   "views": 27,
    "reach": 6,
    "saved": 0,
    "shares": 0
@@ -481,7 +493,7 @@
    "link": "https://www.instagram.com/p/DfzoOKWm0V9/",
    "likes": 0,
    "replies": 0,
-   "views": 23,
+   "views": 24,
    "reach": 9,
    "saved": 0,
    "shares": 0
@@ -493,8 +505,8 @@
    "link": "https://www.instagram.com/p/DfxDZx5FIEm/",
    "likes": 1,
    "replies": 0,
-   "views": 9,
-   "reach": 4,
+   "views": 10,
+   "reach": 5,
    "saved": 0,
    "shares": 0
   },
@@ -505,7 +517,7 @@
    "link": "https://www.instagram.com/p/Dfuem6pllPS/",
    "likes": 1,
    "replies": 0,
-   "views": 11,
+   "views": 12,
    "reach": 5,
    "saved": 0,
    "shares": 0
@@ -517,7 +529,7 @@
    "link": "https://www.instagram.com/p/Dfr50xnkTgh/",
    "likes": 1,
    "replies": 0,
-   "views": 17,
+   "views": 18,
    "reach": 9,
    "saved": 0,
    "shares": 0
@@ -713,18 +725,6 @@
    "reach": 41,
    "saved": 0,
    "shares": 1
-  },
-  {
-   "id": "17915523462498483",
-   "at": "2026-10-26T20:24:38+0000",
-   "text": "Save this for your next proposal. Everything else is decoration.",
-   "link": "https://www.instagram.com/p/De-Il4OFPou/",
-   "likes": 1,
-   "replies": 0,
-   "views": 25,
-   "reach": 8,
-   "saved": 0,
-   "shares": 0
   }
  ]
 }
