@@ -2873,5 +2873,23 @@
     ],
     "text": "You've seen the slide: 7% words, 38% voice, 55% body language. It comes from Albert Mehrabian's 1967 experiments on single words carrying feelings, and Mehrabian has said it doesn't apply to everyday communication. Presenters, your words matter. Write them like they do.",
     "ig_id": "18354130750286776"
+  },
+  {
+    "ids": [
+      "18123799153779519"
+    ],
+    "posted_at": "2026-12-25T15:00:50.905188+00:00",
+    "mood": "studio",
+    "kicker": "Studio Life",
+    "color": "stock",
+    "slides": [
+      {
+        "art": "calendar",
+        "title": "A working month a year,\nspent asking to be paid.",
+        "source": "IPSE",
+        "sub": "About 20 working days a year chasing late payments."
+      }
+    ],
+    "text": "UK research by IPSE found freelancers spend about 20 days a year chasing late payments. That's a whole working month of emails that start with 'Just following up'. Put the deposit, the due date and the late terms in the proposal, so the chasing starts before anyone is late."
   }
 ]
