@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-27T13:58:53+00:00",
+ "updated": "2026-12-27T22:39:34+00:00",
  "errors": [
   "Threads insights: 403: Application does not have permission for this action",
-  "Instagram: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 23:57:32 PST. The current time is Sunday, 27-Dec-26 05:58:54 PST."
+  "Instagram: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 23:57:32 PST. The current time is Sunday, 27-Dec-26 14:39:36 PST."
  ],
  "threads": [
+  {
+   "id": "18003912831022675",
+   "at": "2026-12-27T15:00:47+0000",
+   "text": "In Bonsai's invoice data, 31% of invoices from women freelancers were paid late, against 24% for men and 23% for studios, even after controlling for skills, experience and client size. Worth knowing. Worth saying out loud. Worth sharing with the client who pays everyone late.",
+   "link": "https://www.threads.com/@just.recto/post/DhdMz_-ETUE"
+  },
   {
    "id": "18123799153779519",
    "at": "2026-12-25T15:00:47+0000",
@@ -238,12 +244,6 @@
    "at": "2026-12-15T15:00:44+0000",
    "text": "Bonsai found 90% of late invoices were paid within a month of the due date, and over 75% within two weeks. Late usually means buried, not refused. A Recto invoice moves from draft to sent, viewed, overdue and paid, so you know whether it was opened before you send the nudge.",
    "link": "https://www.threads.com/@just.recto/post/Dg-TR5QDX2P"
-  },
-  {
-   "id": "17986513899135235",
-   "at": "2026-12-15T12:31:27+0000",
-   "text": "Recto timeline blocks show phases and dates on the page, so 'when will it be done?' has an answer before anyone asks. The planning fallacy says your first guess is optimistic. Put the buffer inside the timeline, where it looks like planning, not an excuse.",
-   "link": "https://www.threads.com/@just.recto/post/Dg-CMfakQtZ"
   }
  ]
 }
