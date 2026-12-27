@@ -2891,5 +2891,23 @@
       }
     ],
     "text": "UK research by IPSE found freelancers spend about 20 days a year chasing late payments. That's a whole working month of emails that start with 'Just following up'. Put the deposit, the due date and the late terms in the proposal, so the chasing starts before anyone is late."
+  },
+  {
+    "ids": [
+      "18003912831022675"
+    ],
+    "posted_at": "2026-12-27T15:00:50.818604+00:00",
+    "mood": "studio",
+    "kicker": "Studio Life",
+    "color": "ink",
+    "slides": [
+      {
+        "art": "hourglass",
+        "title": "Same work.\nDifferent wait.",
+        "source": "Bonsai",
+        "sub": "Share of invoices paid late, controlling for skills,\nexperience and client size."
+      }
+    ],
+    "text": "In Bonsai's invoice data, 31% of invoices from women freelancers were paid late, against 24% for men and 23% for studios, even after controlling for skills, experience and client size. Worth knowing. Worth saying out loud. Worth sharing with the client who pays everyone late."
   }
 ]

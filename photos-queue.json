@@ -1,19 +1,5 @@
 [
   {
-    "mood": "studio",
-    "kicker": "Studio Life",
-    "color": "ink",
-    "slides": [
-      {
-        "art": "hourglass",
-        "title": "Same work.\nDifferent wait.",
-        "source": "Bonsai",
-        "sub": "Share of invoices paid late, controlling for skills,\nexperience and client size."
-      }
-    ],
-    "text": "In Bonsai's invoice data, 31% of invoices from women freelancers were paid late, against 24% for men and 23% for studios, even after controlling for skills, experience and client size. Worth knowing. Worth saying out loud. Worth sharing with the client who pays everyone late."
-  },
-  {
     "mood": "page",
     "kicker": "The Page",
     "color": "stock",
