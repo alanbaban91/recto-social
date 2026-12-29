@@ -1,10 +1,40 @@
 {
- "updated": "2026-12-29T07:40:32+00:00",
+ "updated": "2026-12-29T20:28:21+00:00",
  "errors": [
   "Threads insights: 403: Application does not have permission for this action",
-  "Instagram: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 23:57:32 PST. The current time is Monday, 28-Dec-26 23:40:33 PST."
+  "Instagram: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 23:57:32 PST. The current time is Tuesday, 29-Dec-26 12:28:22 PST."
  ],
  "threads": [
+  {
+   "id": "18138928933690884",
+   "at": "2026-12-29T19:30:36+0000",
+   "text": "Elizabeth Newton asked people to tap out a well-known song on a table and guess how often listeners would name it. They guessed 50%. The real figure was 2.5% (1990). You can hear the whole strategy in your head. The client is hearing taps.",
+   "link": "https://www.threads.com/@just.recto/post/Dhi1R_Un2uV"
+  },
+  {
+   "id": "17880992928585818",
+   "at": "2026-12-29T17:00:41+0000",
+   "text": "The first Kurdish newspaper was printed in Cairo. Mikdad Midhat Bedir Khan published Kurdistan on 22 April 1898. It later moved to Geneva, London and Folkestone. The first Kurdish front page was made a long way from home.",
+   "link": "https://www.threads.com/@just.recto/post/DhikIBXidy3"
+  },
+  {
+   "id": "18127592869951445",
+   "at": "2026-12-29T15:01:04+0000",
+   "text": "You set it on A4 with perfect margins. They opened it in a taxi. Better Proposals found 37.7% of proposals were first opened on a phone. A Recto link opens as plain slides, a page-turning book or a magazine spread, so the first look doesn't have to be a pinch and a zoom.",
+   "link": "https://www.threads.com/@just.recto/post/DhiWb0zG2BC"
+  },
+  {
+   "id": "17920748970513212",
+   "at": "2026-12-29T12:31:34+0000",
+   "text": "Only 16% of agencies raise fees for existing clients every year as a habit, while 64% planned to raise fees in the year ahead (State of Digital Agencies, 2025). The plan is easy. The email is the hard part. Pick the date now and put it in the calendar.",
+   "link": "https://www.threads.com/@just.recto/post/DhiFVB3lRMG"
+  },
+  {
+   "id": "18159398254557762",
+   "at": "2026-12-29T10:00:32+0000",
+   "text": "78% of marketers say their briefs give clear strategic direction. 5% of creative agencies agree (BetterBriefs, 2021). The scope is where that gap gets expensive. A Recto scope block puts what's in and what's out side by side, before anyone signs.",
+   "link": "https://www.threads.com/@just.recto/post/Dhh0C5Em9uF"
+  },
   {
    "id": "18124047770602008",
    "at": "2026-12-29T07:30:29+0000",
@@ -214,36 +244,6 @@
    "at": "2026-12-17T10:00:31+0000",
    "text": "The best proposals open with the client's words. Quote the brief, or the problem they described in the meeting, before you say anything about yourself. It proves you listened, and it makes page one about them. It costs nothing but attention.",
    "link": "https://www.threads.com/@just.recto/post/DhC6gKwoPSr"
-  },
-  {
-   "id": "18509360065099145",
-   "at": "2026-12-17T07:30:30+0000",
-   "text": "Title Case For Every Word puts a capital bump in the middle of every phrase. Sentence case lets the line read like a line. Most newspapers set their headlines that way for a reason: it reads like someone talking, not someone announcing.",
-   "link": "https://www.threads.com/@just.recto/post/DhCpVVukQjF"
-  },
-  {
-   "id": "18148759870720203",
-   "at": "2026-12-17T05:00:30+0000",
-   "text": "Reciprocity has limits. Regan's soft drink worked because it was small and unasked-for. A 40-page free strategy is not a gift. It's unpaid work the client didn't request and won't value. Give an insight. Charge for the strategy.",
-   "link": "https://www.threads.com/@just.recto/post/DhCYKoFlVbo"
-  },
-  {
-   "id": "18103156211429270",
-   "at": "2026-12-16T19:30:31+0000",
-   "text": "Bilingual headlines rarely match in length. Kurdish might need more words than the English, or fewer. Don't force them into the same box. Let each language set its own line, and align them by meaning and weight, not by width.",
-   "link": "https://www.threads.com/@just.recto/post/DhBW8EEmSwd"
-  },
-  {
-   "id": "17868597741692014",
-   "at": "2026-12-16T17:00:33+0000",
-   "text": "Writers and designers quote the same project very differently. Writers count words. Designers count rounds. Clients count neither: they count how sure you sound. Whatever you count, write it down, and stop apologising for the number.",
-   "link": "https://www.threads.com/@just.recto/post/DhBFyOLidTu"
-  },
-  {
-   "id": "18114116624263737",
-   "at": "2026-12-16T12:30:41+0000",
-   "text": "Share a Recto link and it opens as a magazine spread, a page-turning book or plain slides. Same document, three ways to meet it. A rate card reads well as a single page. A case study reads well as a spread. A pitch reads well as slides. You choose.",
-   "link": "https://www.threads.com/@just.recto/post/DhAm5KtG6SW"
   }
  ]
 }
