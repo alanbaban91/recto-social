@@ -1,18 +1,5 @@
 [
   {
-    "mood": "page",
-    "kicker": "The Page",
-    "color": "stock",
-    "slides": [
-      {
-        "art": "phone",
-        "title": "You designed for A4.\nThey met it on a phone.",
-        "source": "Better Proposals, 2020"
-      }
-    ],
-    "text": "You set it on A4 with perfect margins. They opened it in a taxi. Better Proposals found 37.7% of proposals were first opened on a phone. A Recto link opens as plain slides, a page-turning book or a magazine spread, so the first look doesn't have to be a pinch and a zoom."
-  },
-  {
     "mood": "pitch",
     "kicker": "The Pitch",
     "color": "signal",

@@ -2973,5 +2973,22 @@
     "posted_at": "2026-12-29T12:31:37.005102+00:00",
     "mood": "studio",
     "text": "Only 16% of agencies raise fees for existing clients every year as a habit, while 64% planned to raise fees in the year ahead (State of Digital Agencies, 2025). The plan is easy. The email is the hard part. Pick the date now and put it in the calendar."
+  },
+  {
+    "ids": [
+      "18127592869951445"
+    ],
+    "posted_at": "2026-12-29T15:01:07.244981+00:00",
+    "mood": "page",
+    "kicker": "The Page",
+    "color": "stock",
+    "slides": [
+      {
+        "art": "phone",
+        "title": "You designed for A4.\nThey met it on a phone.",
+        "source": "Better Proposals, 2020"
+      }
+    ],
+    "text": "You set it on A4 with perfect margins. They opened it in a taxi. Better Proposals found 37.7% of proposals were first opened on a phone. A Recto link opens as plain slides, a page-turning book or a magazine spread, so the first look doesn't have to be a pinch and a zoom."
   }
 ]
