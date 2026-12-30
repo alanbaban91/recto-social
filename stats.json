@@ -1,10 +1,40 @@
 {
- "updated": "2026-12-30T07:18:06+00:00",
+ "updated": "2026-12-30T19:54:41+00:00",
  "errors": [
   "Threads insights: 403: Application does not have permission for this action",
-  "Instagram: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 23:57:32 PST. The current time is Tuesday, 29-Dec-26 23:18:06 PST."
+  "Instagram: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 23:57:32 PST. The current time is Wednesday, 30-Dec-26 11:54:42 PST."
  ],
  "threads": [
+  {
+   "id": "17948052624096942",
+   "at": "2026-12-30T19:30:29+0000",
+   "text": "How long does it take you to answer 'what do you do?' If it's more than one breath, the first page of your proposal has the same problem.",
+   "link": "https://www.threads.com/@just.recto/post/DhlaEMom9O-"
+  },
+  {
+   "id": "18145086703558700",
+   "at": "2026-12-30T17:00:34+0000",
+   "text": "Open Page: last working days of the year. What's one thing you're not taking into January? A client type, a tool, a sentence you're tired of writing. Leave it here.",
+   "link": "https://www.threads.com/@just.recto/post/DhlI6M6ldqz"
+  },
+  {
+   "id": "18673977652047468",
+   "at": "2026-12-30T12:30:37+0000",
+   "text": "84% of agencies spend between three and ten hours or more every month chasing late payments (Ignition, 2025). That's up to a working day and a bit, every month, spent on work that was finished long ago. Put a number on those hours. Then look at your deposit policy again.",
+   "link": "https://www.threads.com/@just.recto/post/DhkqA27IPzH"
+  },
+  {
+   "id": "18101074082267032",
+   "at": "2026-12-30T10:00:34+0000",
+   "text": "In 2018, 55% of clients downloaded the PDF when Better Proposals offered it. By 2022 it was 12%. People got comfortable reading in the browser. Recto gives you a link that opens like a magazine, a book or slides, and a print-ready PDF for the 12%.",
+   "link": "https://www.threads.com/@just.recto/post/DhkY2AfFkNH"
+  },
+  {
+   "id": "18122978380815731",
+   "at": "2026-12-30T07:30:32+0000",
+   "text": "Most agencies win fewer than half their pitches. That's the picture in the 4A's survey of 2025 new business. If you lost more than you won this year, you had an ordinary year. The useful number is how many you should have turned down.",
+   "link": "https://www.threads.com/@just.recto/post/DhkHrKhFZBB"
+  },
   {
    "id": "17941141788413706",
    "at": "2026-12-30T05:00:37+0000",
@@ -214,36 +244,6 @@
    "at": "2026-12-18T07:30:32+0000",
    "text": "Every page should answer one question. Page one: what's the problem? Page two: what will you do? Somewhere: how much, by when, and who signs. If a page answers no question, it's decoration. If it answers three, it's three pages.",
    "link": "https://www.threads.com/@just.recto/post/DhFOIQgEUQ3"
-  },
-  {
-   "id": "18193350277365332",
-   "at": "2026-12-18T05:00:48+0000",
-   "text": "Specific beats famous, even in testimonials. 'They turned our 40-page deck into 12' is worth more than 'Great to work with' from a household name. Ask happy clients one question: what changed after we worked together? Quote the answer.",
-   "link": "https://www.threads.com/@just.recto/post/DhE8_76lAw_"
-  },
-  {
-   "id": "18162554287448534",
-   "at": "2026-12-17T19:30:48+0000",
-   "text": "Open Page: Arabic and Kurdish are both official languages of Iraq, yet so much design work here is English-only. Designers: when did you last set a proposal in Kurdish? What made you choose, or not?",
-   "link": "https://www.threads.com/@just.recto/post/DhD7w-SmcVh"
-  },
-  {
-   "id": "18201136897396195",
-   "at": "2026-12-17T17:00:32+0000",
-   "text": "Loss aversion works on freelancers too. We keep the bad client because losing the income feels worse than the stress feels good to drop. Run the numbers once: hours, revisions, late invoices. Sometimes the bravest business decision is a polite goodbye.",
-   "link": "https://www.threads.com/@just.recto/post/DhDqkaTlCT0"
-  },
-  {
-   "id": "18044009969852578",
-   "at": "2026-12-17T15:00:55+0000",
-   "text": "An unsigned proposal reads like a draft. A signed one reads like an offer. In Proposify's data, proposals the sender signed before sending had a 65% higher close rate and closed 25% faster. Put your name on it first. A Recto document ends with a signature block for exactly that.",
-   "link": "https://www.threads.com/@just.recto/post/DhDc4VdlBSN"
-  },
-  {
-   "id": "18119038325595694",
-   "at": "2026-12-17T12:30:34+0000",
-   "text": "The identity you spent three weeks on deserves better than a screenshot. Paste straight from Illustrator onto a Recto page, and it goes into the proposal exactly as you made it. The work should look as good in the pitch as it did on your screen.",
-   "link": "https://www.threads.com/@just.recto/post/DhDLrM4kZ2w"
   }
  ]
 }
