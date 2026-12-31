@@ -1,10 +1,46 @@
 {
- "updated": "2026-12-31T07:22:44+00:00",
+ "updated": "2026-12-31T20:13:52+00:00",
  "errors": [
   "Threads insights: 403: Application does not have permission for this action",
-  "Instagram: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 23:57:32 PST. The current time is Wednesday, 30-Dec-26 23:22:45 PST."
+  "Instagram: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 23:57:32 PST. The current time is Thursday, 31-Dec-26 12:13:52 PST."
  ],
  "threads": [
+  {
+   "id": "18120963137613327",
+   "at": "2026-12-31T19:30:48+0000",
+   "text": "Last night of the year. Somewhere a studio is renaming a folder from 2026 to 2027 and calling it a rebrand. Close the laptop. The proposal reads better after a holiday, and so do you.",
+   "link": "https://www.threads.com/@just.recto/post/Dhn-5XfGE59"
+  },
+  {
+   "id": "18657634327044492",
+   "at": "2026-12-31T17:00:32+0000",
+   "text": "In the 1920s Taufiq Wahby, from Sulaymaniyah, reworked the Arabic script so it could spell Kurdish: letters out, new letters in. Then the type had to be cast abroad, and he reportedly paid for it himself. Every Kurdish page set today owes something to that bill.",
+   "link": "https://www.threads.com/@just.recto/post/Dhntsx1lucu"
+  },
+  {
+   "id": "17981550168159100",
+   "at": "2026-12-31T15:00:50+0000",
+   "text": "Launch day isn't the end of the work, so it shouldn't be the end of the price. Better Proposals found offers with monthly fees sold for 28.5% more, against 16.3% for offers with only initial costs. If you'll be there after launch, put the after in the proposal.",
+   "link": "https://www.threads.com/@just.recto/post/Dhnf_3OoMwU"
+  },
+  {
+   "id": "18670743997015636",
+   "at": "2026-12-31T12:30:35+0000",
+   "text": "79% of agencies have nobody dedicated to their own marketing (State of Digital Agencies, 2025). The people who write everyone's story don't have an owner for theirs. Give it a name and two hours a week. Even if the name is yours.",
+   "link": "https://www.threads.com/@just.recto/post/DhnOzaakbdL"
+  },
+  {
+   "id": "18003102240052080",
+   "at": "2026-12-31T10:00:29+0000",
+   "text": "Before the year closes: open the invoices still marked 'viewed'. In Recto that means the client saw it and hasn't paid. A short, kind note on the last day of the year has a good excuse built in.",
+   "link": "https://www.threads.com/@just.recto/post/Dhm9oP3HKMm"
+  },
+  {
+   "id": "18128579362974002",
+   "at": "2026-12-31T07:31:31+0000",
+   "text": "In a 2017 Harvard study, people who asked more questions were better liked, and follow-up questions did most of the work. The people asking didn't expect it. In your next first meeting, count how many of your questions came from their last answer.",
+   "link": "https://www.threads.com/@just.recto/post/DhmslSCnHaZ"
+  },
   {
    "id": "18400849138161668",
    "at": "2026-12-31T05:00:52+0000",
@@ -208,42 +244,6 @@
    "at": "2026-12-19T10:00:33+0000",
    "text": "Agencies that win reviews often get one thing right before the pitch: they ask to talk to the people who'll use the work, not only the people who wrote the brief. The insight that wins rarely lives in the RFP.",
    "link": "https://www.threads.com/@just.recto/post/DhIEGPnFYXq"
-  },
-  {
-   "id": "18290702224295790",
-   "at": "2026-12-19T07:31:32+0000",
-   "text": "A good case study fits on one page: the problem in one line, the decision you made, the result with one number, and one quote. If it needs four pages, it's not a case study yet. It's a project diary.",
-   "link": "https://www.threads.com/@just.recto/post/DhHzC1MljZN"
-  },
-  {
-   "id": "18082382837756319",
-   "at": "2026-12-19T05:00:34+0000",
-   "text": "The mere exposure effect works quietly. A client who's seen your name in their feed for six months doesn't remember the posts. They just feel like they know you. That's what consistency buys: not likes, familiarity.",
-   "link": "https://www.threads.com/@just.recto/post/DhHhxIJnJlR"
-  },
-  {
-   "id": "18355752367283202",
-   "at": "2026-12-18T19:30:41+0000",
-   "text": "Right-to-left isn't only for words. Arrows, progress bars and 'next' buttons flip direction in a Kurdish or Arabic layout, because 'forward' points left. A mirrored layout with a left-to-right arrow in it reads like a typo.",
-   "link": "https://www.threads.com/@just.recto/post/DhGgjEWD3tk"
-  },
-  {
-   "id": "17959703046292531",
-   "at": "2026-12-18T17:01:52+0000",
-   "text": "Studios that win steady work tend to say the same thing about it: the clients came from other clients. Word of mouth isn't magic. It's a good project, a clean handover and a reason for the client to mention you. Make the last page of every project as good as the first.",
-   "link": "https://www.threads.com/@just.recto/post/DhGPhLhkQ0Y"
-  },
-  {
-   "id": "17882662788567953",
-   "at": "2026-12-18T12:30:33+0000",
-   "text": "Your proposal has the price on page eight. Recto shows you if the client reached page eight, and how long they stayed. If everyone stops at page five, the problem isn't the price. It's page five.",
-   "link": "https://www.threads.com/@just.recto/post/DhFwd3dkTMo"
-  },
-  {
-   "id": "18130246879924788",
-   "at": "2026-12-18T10:00:39+0000",
-   "text": "A follow-up should add something. A new idea, a relevant example, a date that's getting close. 'Just checking in' adds nothing and asks for a reply. The best second email gives the client a reason to open the proposal again.",
-   "link": "https://www.threads.com/@just.recto/post/DhFfULZlmKe"
   }
  ]
 }
