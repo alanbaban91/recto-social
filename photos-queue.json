@@ -1,18 +1,5 @@
 [
   {
-    "mood": "pitch",
-    "kicker": "The Pitch",
-    "color": "signal",
-    "slides": [
-      {
-        "art": "loop",
-        "title": "Price the after.",
-        "source": "Better Proposals, 2020"
-      }
-    ],
-    "text": "Launch day isn't the end of the work, so it shouldn't be the end of the price. Better Proposals found offers with monthly fees sold for 28.5% more, against 16.3% for offers with only initial costs. If you'll be there after launch, put the after in the proposal."
-  },
-  {
     "mood": "page",
     "kicker": "The Page",
     "color": "ink",

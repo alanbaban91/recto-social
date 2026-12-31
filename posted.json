@@ -3086,5 +3086,22 @@
     "posted_at": "2026-12-31T12:30:38.479613+00:00",
     "mood": "studio",
     "text": "79% of agencies have nobody dedicated to their own marketing (State of Digital Agencies, 2025). The people who write everyone's story don't have an owner for theirs. Give it a name and two hours a week. Even if the name is yours."
+  },
+  {
+    "ids": [
+      "17981550168159100"
+    ],
+    "posted_at": "2026-12-31T15:00:53.706745+00:00",
+    "mood": "pitch",
+    "kicker": "The Pitch",
+    "color": "signal",
+    "slides": [
+      {
+        "art": "loop",
+        "title": "Price the after.",
+        "source": "Better Proposals, 2020"
+      }
+    ],
+    "text": "Launch day isn't the end of the work, so it shouldn't be the end of the price. Better Proposals found offers with monthly fees sold for 28.5% more, against 16.3% for offers with only initial costs. If you'll be there after launch, put the after in the proposal."
   }
 ]
