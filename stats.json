@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-30T19:54:41+00:00",
+ "updated": "2026-12-31T07:22:44+00:00",
  "errors": [
   "Threads insights: 403: Application does not have permission for this action",
-  "Instagram: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 23:57:32 PST. The current time is Wednesday, 30-Dec-26 11:54:42 PST."
+  "Instagram: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 23:57:32 PST. The current time is Wednesday, 30-Dec-26 23:22:45 PST."
  ],
  "threads": [
+  {
+   "id": "18400849138161668",
+   "at": "2026-12-31T05:00:52+0000",
+   "text": "A letter from 1786 explains the shape of your proposal. Georg Christoph Lichtenberg described a sheet that keeps its proportions when you fold it in half. In 1922 Germany made it a standard, and we got A4. A good format can wait 136 years for its moment.",
+   "link": "https://www.threads.com/@just.recto/post/DhmbV3CmysD"
+  },
   {
    "id": "17948052624096942",
    "at": "2026-12-30T19:30:29+0000",
@@ -238,12 +244,6 @@
    "at": "2026-12-18T10:00:39+0000",
    "text": "A follow-up should add something. A new idea, a relevant example, a date that's getting close. 'Just checking in' adds nothing and asks for a reply. The best second email gives the client a reason to open the proposal again.",
    "link": "https://www.threads.com/@just.recto/post/DhFfULZlmKe"
-  },
-  {
-   "id": "18138129904750785",
-   "at": "2026-12-18T07:30:32+0000",
-   "text": "Every page should answer one question. Page one: what's the problem? Page two: what will you do? Somewhere: how much, by when, and who signs. If a page answers no question, it's decoration. If it answers three, it's three pages.",
-   "link": "https://www.threads.com/@just.recto/post/DhFOIQgEUQ3"
   }
  ]
 }
