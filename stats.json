@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-31T20:13:52+00:00",
+ "updated": "2027-01-01T07:39:13+00:00",
  "errors": [
   "Threads insights: 403: Application does not have permission for this action",
-  "Instagram: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 23:57:32 PST. The current time is Thursday, 31-Dec-26 12:13:52 PST."
+  "Instagram: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 23:57:32 PST. The current time is Thursday, 31-Dec-26 23:39:13 PST."
  ],
  "threads": [
+  {
+   "id": "18119699000163565",
+   "at": "2027-01-01T07:30:28+0000",
+   "text": "The fresh start effect is real. Dai, Milkman and Riis found searches for 'diet' and visits to the gym rise at the start of a week, a month, a year (2014). Clients feel it too. The project they shelved in October may look different this week. Ask.",
+   "link": "https://www.threads.com/@just.recto/post/DhpRQO4JX-a"
+  },
+  {
+   "id": "18114551405576250",
+   "at": "2027-01-01T05:00:30+0000",
+   "text": "Start the year with one good template instead of ten decent ones. Same margins, same type sizes, same place for the price. The next proposal then begins at the part that needs thinking.",
+   "link": "https://www.threads.com/@just.recto/post/DhpAFw6F7pL"
+  },
   {
    "id": "18120963137613327",
    "at": "2026-12-31T19:30:48+0000",
@@ -232,18 +244,6 @@
    "at": "2026-12-19T15:00:54+0000",
    "text": "Two different studies, the same number. Better Proposals found its best-converting proposals averaged 7 sections, and Proposify's 2026 data says the same about winning proposals. Which seven is your call. This is ours: problem, approach, scope, timeline, proof, price, next step.",
    "link": "https://www.threads.com/@just.recto/post/DhImd5jEds2"
-  },
-  {
-   "id": "18126487900979639",
-   "at": "2026-12-19T12:30:32+0000",
-   "text": "When you send a client their budget, their strategy and their launch dates, that's not your content to leak. Recto documents are end-to-end encrypted and private until you publish a link.",
-   "link": "https://www.threads.com/@just.recto/post/DhIVQsQFHxH"
-  },
-  {
-   "id": "18348560851259887",
-   "at": "2026-12-19T10:00:33+0000",
-   "text": "Agencies that win reviews often get one thing right before the pitch: they ask to talk to the people who'll use the work, not only the people who wrote the brief. The insight that wins rarely lives in the RFP.",
-   "link": "https://www.threads.com/@just.recto/post/DhIEGPnFYXq"
   }
  ]
 }
