@@ -3199,5 +3199,22 @@
     "posted_at": "2027-01-02T12:30:32.082711+00:00",
     "mood": "studio",
     "text": "28% of agencies bill hourly, 28% sell packages or subscriptions, 25% price by project and 10% work on retainer (Ignition, 2025). Nobody has settled this. So stop asking which model is right and ask which one you can explain in a sentence."
+  },
+  {
+    "ids": [
+      "18596640034078380"
+    ],
+    "posted_at": "2027-01-02T15:00:47.203802+00:00",
+    "mood": "page",
+    "kicker": "The Page",
+    "color": "ink",
+    "slides": [
+      {
+        "art": "juggle",
+        "title": "Seven is a myth.\nFour is a plan.",
+        "source": "Miller, 1956; Cowan, 2001"
+      }
+    ],
+    "text": "George Miller's 'magical number seven' is quoted on every presentation course. Later research by Nelson Cowan put working memory closer to four chunks. Four packages. Four steps. Four numbers on a slide. After that, people stop holding and start skimming."
   }
 ]
