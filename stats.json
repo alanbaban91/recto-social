@@ -1,10 +1,16 @@
 {
- "updated": "2027-01-01T20:30:07+00:00",
+ "updated": "2027-01-02T07:09:20+00:00",
  "errors": [
   "Threads insights: 403: Application does not have permission for this action",
-  "Instagram: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 23:57:32 PST. The current time is Friday, 01-Jan-27 12:30:08 PST."
+  "Instagram: 400: Error validating access token: Session has expired on Thursday, 24-Dec-26 23:57:32 PST. The current time is Friday, 01-Jan-27 23:09:23 PST."
  ],
  "threads": [
+  {
+   "id": "17928243030528876",
+   "at": "2027-01-02T05:00:31+0000",
+   "text": "Tables with every line drawn look like prison windows. Remove the vertical rules first. Then the outer box. Keep one thin line under the header and one above the total. The numbers will hold themselves up.",
+   "link": "https://www.threads.com/@just.recto/post/Dhrk464pUso"
+  },
   {
    "id": "18587755000072768",
    "at": "2027-01-01T19:30:27+0000",
@@ -238,12 +244,6 @@
    "at": "2026-12-20T10:00:32+0000",
    "text": "Better Proposals found a branded proposal link raised the chance of winning by up to 13.4% (2020). Small signals of care add up: your domain, your fonts, the client's logo spelled right. Nobody wins on a link. Plenty lose on sloppiness.",
    "link": "https://www.threads.com/@just.recto/post/DhKo4-LFU7H"
-  },
-  {
-   "id": "18137270902706388",
-   "at": "2026-12-20T07:30:30+0000",
-   "text": "Hierarchy on a Kurdish page works the same as in English, but the eye starts top right. Put the most important element where the reader starts: top right for Kurdish and Arabic, top left for English. In a bilingual document, both corners matter.",
-   "link": "https://www.threads.com/@just.recto/post/DhKXuBkGxSd"
   }
  ]
 }
